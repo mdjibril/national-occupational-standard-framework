@@ -1,0 +1,890 @@
+{
+  "trade_name": "NOS Poultry Production",
+  "level": 3,
+  "units": [
+    {
+      "code": "AHP/PP/001/L3",
+      "title": "Work Safely in Poultry Production Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Work safely in Poultry Production Environment.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain safe work practices along the poultry production value chain"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify safety signs and symbols in poultry processing facilities"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Use safety signs and symbols correctly"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Demonstrate safe work practices and instructions in poultry processing facilities"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Operate in accordance with health and safety practices"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Comply with safety standards in poultry processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify work environment hazards"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "State types of hazards and risks in poultry processing facilities"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "State safety standards in poultry processing facilities"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use safety tools, materials and equipment in poultry processing facilities"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Apply personal protective equipment (PPE) in poultry processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the types of PPEs"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Select appropriate PPE"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Demonstrate the use of PPE"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Maintain PPE before and after use"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Response to accidents/injury in poultry processing",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Locate first aid facility"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Use basic dressing materials"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Respond to supervisor given instructions"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Report accident/injury to the appropriate supervisor"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Apply safe work habit and clean work environment in poultry processing",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Use safe access and exit routes in the work environment"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Identify appropriate working tools, materials and equipment"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Use tools and equipment safely in accordance with the supervisor\u2019s instructions"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Return all tools, equipment and unused materials for appropriate storage"
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Carry out general housekeeping of work environment"
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Dispose all wastes appropriately to designated waste facilities"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Comply with standards of lifting, loading/offloading and stacking of materials in poultry processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Identify lifting and stacking techniques"
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Demonstrate lifting techniques in loading and offloading of materials without assistance"
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Demonstrate correct lifting and loading techniques with mechanical assistance"
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Stack materials correctly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/002/L3",
+      "title": "Communicate Effectively in Poultry Production Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Explain the use of a non-complex communication system in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use a verbal means to pass on necessary information"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Use non-verbal means to convey necessary information e.g. body language, signs"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Interpret symbols and signs appropriately"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Source for information in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the source of information in the work environment"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Relate effectively with the source of information"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use the different information flow systems in a work environment"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use information gathered to avoid challenges in a work situation"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Report findings appropriately in accordance with laid down procedures in the work environment i.e. Cards, Flip Chart"
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Use simple communication gadget like mobile phones and table phones"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Explain various means of communication in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Locate the various communication equipment in the work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use effectively the various communication equipment in a work environment"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Pass information effectively to the right personnel"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Obey instructions in line with ethics of the work environment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/003/L3",
+      "title": "TEAM WORK",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Positive working relationship with colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the need for developing positive working relationship with colleagues"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Recognize the importance of relating with other people in a way that makes them feel valued and respected"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Assist team members when required."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Report to the appropriate personnel when request for assistance fall outside area of responsibility."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate information to colleagues about individual work that may affect team work."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Take responsibility within the team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize own role and responsibilities within a team"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Perform individual tasks in line with the team\u2019s rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Participate effectively in teamwork."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Compliance with policy of organisation",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain organizational code of conduct"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Work in line with organizational standard"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Use organizational code of practice"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Adhere strictly to instructions given by the Management"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/004/L3",
+      "title": "POULTRY Production",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the development of poultry industry in Nigeria",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Describe the terminologies used in poultry farming (Breeder, Layer, Broiler etc)"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Summarize the development of poultry production in Nigeria"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Mention the socio-economic importance of poultry production"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain factors that affect poultry production in a farm (diseases, weather, feeds, housing, breed, management etc)"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the employment opportunities in the poultry industry",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Describe the poultry value chain"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify the value chain actors in the poultry industry (Producers, Processors, feed millers, Vet. Healthcare providers etc.)"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify the various career opportunities in the poultry value chain"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "list the main forms of marketing used in the poultry industry"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know the Spread of Poultry Industry in Nigeria",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Sketch the map of Nigeria indicating the major Commercial Poultry producing Regions"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use the map to locate various breeds of poultry found in each region"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Identify the various climatic zones suitable for commercial poultry production in Nigeria"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Identify risk undertakers in the poultry industry in Nigeria (NAIC, NIRSAL,)"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Identify the major commercial consumers of poultry products in Nigeria (Restaurants, Beverage companies)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/005/L3",
+      "title": "POULTRY HOUSING AND EQUIPMENT",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the housing needs for poultry",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the components of poultry house (roof, wall, and floor etc)"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe the needs for a proper shape and orientation of the poultry (wind flow, sun direction etc)"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Sketch different poultry houses (brooding pen, growing, and laying pen)"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Deep Litter Housing type",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Describe typical Deep Litter Housing"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Compute floor spacing requirement for the different types (Broiler, layers etc) of poultry on deep Litter"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify different litter materials (wood shavings, rice husk etc)"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Identify suitable feeders and drinkers for a deep litter system"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "understand Battery Cage Housing in Poultry production",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Describe the different types of Battery Cage housing (Rows, Tiers etc)"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Discuss the advantages of Battery Cage housing system (clean eggs, prevent cannibalism, reduced rate of disease transmission, etc)"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Describe the space requirement for caged birds (stocking density)"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Identify materials for making cages (wire mesh, wood etc)"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Identify suitable feeders and drinkers in a battery cage."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know the Application of various Equipment in a Poultry House",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Use the feeding Scoop to distribute feeds unto the feeding Trough"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Carry out the inspection of Drinker Pipes and Nipples to detect and rectify blockages"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Measure and administer powdered and liquid supplements in drinking water"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Carry out Cleaning and Disinfection of the Equipment for various uses"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Dismantle, Service and Couple various Equipment (Feeders, Drinkers, Knapsack, Automatic Syringes etc) in the Poultry House"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Assemble, Clean and Store Equipment appropriately after use."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/006/L3",
+      "title": "POULTRY BREEDING FARM OPERATIONS",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the Attributes of Breeder Chicks",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Select Broiler Breeder Chicks with the best Attributes (general health, body conformation etc)"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Select Layer Breeder Chicks with the best Attributes (general health, body conformation etc)"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Observe and remove Breeder Chicks with signs of deformities (multiple legs, curly legs, paralysis, blindness etc)"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Count and Package the Selected Chicks in Cartons for Onward Delivery to the Brooding Pens"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Understand the Management of Breeder Eggs",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Supervise the feeding of the Parent Stock to ensure the intake of adequate feed"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Gather and Crate the Laid Eggs for proper storage before transfer to Incubator"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Sort and Candle Eggs to Select Fertile Eggs for Incubation"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Understand the Brooding of Breeder Chicks",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Execute Biosecurity, Cleaning and Sanitation of the Brooding Pen and surrounding"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Demonstrate management operations (Feeders, Waterers, Lighting, Heating etc)"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Organize Brooding Pen Equipment (Blinds, Hoovers, Feeders, Drinkers, Thermometers, Hygrometer, Bulbs etc)"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Examine the Brooding Pen for signs of Disease, Stress, Uniform growth, Wet Litter, Pest, Rodents etc)"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Understand Rearing of Breeding Chicks (Weeks 0-8)",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Monitor Chicks Growth to ensure uniformity in Weights (Measure Weight)"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Vaccinate Birds during Rearing"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Cull Sick or Stunted Birds"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Identify and Separate Virile Cocks from the Rearing Flocks"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/007/L3",
+      "title": "Poultry feeding",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand the Digestive System of Birds",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Describe the digestive system of Birds"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain the different classes of nutrients of poultry feeds (protein, carbohydrates, fats, minerals and vitamins etc)"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "State the nutrient requirement of different classes of poultry"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the formulation of poultry Feeds",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "List the requirements for feed formulation"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Measure the quantity of ingredients for various classes of poultry feeds based on the Pearson and Double Pearson methods"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify the different forms of poultry feeds (Mash, Pellets and Crumbles)"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Describe the physical and chemical characteristics of a good poultry feed"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Understand the Feeding of Poultry birds",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Measure appropriate quantity of Feeds from the storage facility."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Deliver Feeds from the storage facility to the Pen"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Differentiate the two main types of feeding poultry birds (Ad Lib and Controlled)"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Serve required ration of feeds to Chicks, Layers, Growers, Pre-Layers etc"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Serve required ration to Starter, Grower and Finishing Broiler"
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Serve the required ration to Breeder Hen"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/008/L3",
+      "title": "Broiler Chicks Production",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand the Management of Broiler Chicks/Pouts for Meat",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Describe the attributes of good broiler chicks (weight, liveability, plumage etc)"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify the different breeds of commercial broiler chickens in Nigeria"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Distinguish between Optimal and Sub-Optimal performing Broiler breeds in Nigeria (Anak, Marshal, Arbo Acres, cobb etc)"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Starter, Grower and Finisher",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Demonstrate the brooding of Broiler Chicks"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Discuss the feeding of Broilers for Optimal growth"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Demonstrate the periodic Weighing of Broilers in order to achieve uniform growth rate"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Understand Broiler Chicken Processing",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Isolate and transport the birds to the slaughter room"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Carry out the Slaughter/ Bleeding of broilers"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Carry out Depluming (Defeather) and washing of the carcass"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Eviscerate and wash the carcass and viscera"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Cut the carcass into various parts and wash the parts"
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Carryout packaging and cooling of the meat"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Understand Broiler Meat Quality",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "List the factors that affects Broiler meat quality"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Identify signs of meat spoilage"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Discuss the shelf life of Broiler meat"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/009/L3",
+      "title": "Poultry Diseases",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the Common Types of Poultry Diseases",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Mention the common types of poultry diseases (Viral, Bacterial, Parasitic, Fungal, Nutritional etc)"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Carry out the examination of the flocks for signs of diseases"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Carry out the isolation of sick birds from the flock"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Carry out quarantine of the sick birds"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Institute Biosecurity measures in the Pen/Farm premises"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Understand how to recognize unhealthy birds",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify birds with ruffled feathers in the Pen"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify birds with soiled vents"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify birds with watery and swollen eyes"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Identify birds with droopy wings"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Identify birds with swollen /discoloration of Combs and Wattles"
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Identify weak and unresponsive birds"
+            },
+            {
+              "pc_code": "2.7",
+              "description": "Identify birds producing rales and coughing sounds"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Understand Disease Control and Prevention",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Discuss available vaccines and medications"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Summarize poultry vaccination schedules"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Administer basic drugs and supplements in drinking water and feeds"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Carryout measures for the prevention of disease outbreak on a farm (Biosecurity)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AHP/PP/010/L3",
+      "title": "Keeping Farm Records",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand importance of keeping Farm Record",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Maintain farm Diary"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Maintain Farm activity calendar"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Maintain Flock Records"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Understand the trend of diseases on the farm",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Maintain Health Records"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Display Vaccination records"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Maintain records of seasonal disease occurrence"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Understand Cost-Benefit Analysis",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Develop inventory of inputs (feeds, drugs etc)"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Display records of services rendered (veterinary, utility, fumigation, sanitation etc)"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Keep records of mortalities, morbidities etc"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Analyse records of outputs including by-products"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -125,6 +125,7 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | Painting and Decoration | ✅ | ✅ | ✅ | | |
 | Pastries and Confectionery | ✅ | ✅ | ✅ | ✅ | |
 | Plumbing | ✅ | ✅ | ✅ | | |
+| Poultry Production | ✅ | ✅ | ✅ | | |
 | Refrigeration and Air Conditioning | ✅ | ✅ | ✅ | | |
 | Rice Processing | ✅ | ✅ | ✅ | ✅ | |
 | Root and Tuber Crop Production | ✅ | ✅ | | | |
