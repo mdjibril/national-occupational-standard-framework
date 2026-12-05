@@ -1,0 +1,1376 @@
+{
+  "trade_name": "NOS Beekeeping Practice",
+  "level": 2,
+  "units": [
+    {
+      "code": "AGR/BKP/001/L2",
+      "title": "Work Safely in Beekeeping Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Work safely in Beekeeping Environment.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain safe work practices along the Beekeeping production value chain"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify safety signs and symbols in Beekeeping processing facilities"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Provide safety signs and symbols correctly"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Demonstrate safe work practices and instructions in Beekeeping processing facilities"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Operate in accordance with health and safety practices"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Comply with safety standards in Beekeeping processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify work environment hazards"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "State types of hazards and risks in Beekeeping processing facilities"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "State safety standards in Beekeeping processing facilities"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use safety tools, materials and equipment in Beekeeping processing facilities"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Use personal protective equipment (PPE) in Beekeeping processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the types of PPEs"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Select appropriate PPE"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Demonstrate the use of PPE"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Maintain PPE before and after use"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know accidents/injury in Beekeeping processing",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Locate first aid facility."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Use basic dressing materials."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Report accident/injury to the appropriate supervisor"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Apply safe work habit and clean work environment in Beekeeping processing",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Use safe access in the work environment"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Use exit routes in the work environment"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Identify appropriate working tools, materials and equipment"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Use tools and equipment safely in accordance with the supervisor\u2019s instructions"
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Return all tools, equipment materials for appropriate storage."
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Carry out general housekeeping of work environment"
+            },
+            {
+              "pc_code": "5.7",
+              "description": "Dispose all wastes appropriately to designated waste facilities"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Comply with standards of lifting, loading/off-loading and stacking of materials in Beekeeping processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Load and offload materials without using mechanical assisted lifting techniques."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Load and offload material using mechanical assisted lifting techniques."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Stack materials correctly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/002/L2",
+      "title": "Communicate Effectively in Beekeeping Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Apply the use of a non-complex communication system in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use a verbal means to pass on necessary information"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Use non-verbal means to convey necessary information"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Interpret symbols and signs appropriately"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the sources of information in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the source of information in the work environment"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Use the different information flow systems in a work environment"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use information gathered to avoid challenges in a work situation"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Report findings appropriately in accordance with laid down procedures in the work environment i.e. Cards, Flip Chart"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Use simple communication gadget"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Use various means of communication in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Locate the various communication equipment in the work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use effectively the various communication equipment in a work environment"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Pass information effectively to the right personnel"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Follow instructions in line with ethics of the work environment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/003/L2",
+      "title": "TEAMWORK IN BEEKEEPING PRACTICES",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand positive working relationship with colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the need for developing positive working relationship with colleagues"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain the importance of relating with other people in a way that makes them feel valued and respected"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Assist team members in lifting, carrying and stacking bee equipment."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain the report procedure to the appropriate personnel when request for assistance fall outside area of responsibility."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate information to colleagues about individual work that may affect team work."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the responsibilities within the team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Describe your own roles and responsibilities within a team"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Evaluate individual tasks in line with the team\u2019s rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain the effectiveness of Participation in teamwork."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Comply with the organisational policy",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain organizational code of conduct"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain the organizational standard in bee keeping"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Adhere strictly to instructions given by the Management"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/004/L2",
+      "title": "Inspection of hives.",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Wear protective gears for hive inspection",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Put on protective gears"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Observe the hive entrance"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Observe bees-movement or mortality outside the hive"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain the importance of observing bee movement or mortality outside the hive"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Smoke the hive and open it",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Observe bee clusters during smoking"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain the importance of bee clusters"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Describe the methods of opening the hive"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use the methods to open the hive"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know the information about the condition of the colony and hive.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Recognise the presence of the queen or fresh eggs"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain the importance of the presence of the queen or fresh eggs"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Ascertain the performance of the queen"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Explain the importance of the performance of the queen."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Ascertain if there are signs of impending swarming"
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Explain the importance of preventing swarming"
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Ascertain the presence or absence of honey and provisions."
+            },
+            {
+              "pc_code": "3.8",
+              "description": "Verify the presence of any enemies in the hive"
+            },
+            {
+              "pc_code": "3.9",
+              "description": "Explain the importance of appropriate actions against any existing enemies in the hive"
+            },
+            {
+              "pc_code": "3.10",
+              "description": "Ascertain the presence of fully capped honey combs for harvesting"
+            },
+            {
+              "pc_code": "3.11",
+              "description": "Explain the importance of capped honey combs for harvesting"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Perform necessary action/ manipulation",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Explain the importance of timely intervention/manipulation in accordance with the observations during inspection."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Carry out timely intervention in accordance with the observations during inspection."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Carry out manipulation in accordance with the observations during inspection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/005/L2",
+      "title": "Colony division.",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Prepare the starter colony for splitting",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain stater colony"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Split colony"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Strengthen the population of the starter colony by feeding."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Remove any pest and enemies from the starter colony."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Put the combs back in order"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Cage queen bee.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify queen cage"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Describe method of locating queen"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain reasons for caging the queen"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Locate queen bee inside hive"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Cage queen bee in the hive"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Acquire new hive to accommodate the split colony",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain ways of obtaining new hives for colony division."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain methods of placing new hive near old hive for colony division"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain procedure on how to transfer bees into new hive."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Split the colonies.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "List the methods of splitting colony."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain splitting methods and procedures of splitting colony"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Carry out procedures for splitting colonies"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/006/L2",
+      "title": "Swarming Procedures",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Inspect the combs for signs of swarming.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the signs of swarming on the combs"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain the signs of swarming on the combs"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Describe impact of swarming"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Identify the possible causes of swarming.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "List the possible causes of swarming"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain the possible causes of swarming"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Describe the behavior of bees during swarming"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Take appropriate actions to prevent or abort swarming.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "List the appropriate steps to be taken to prevent swarming."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Describe the appropriate steps to be taken to prevent swarming."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Carry out steps to prevent swarming"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Abort swarming."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/007/L2",
+      "title": "Procedures of feeding Bees.",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Evaluate the feeding needs of each hive",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Inspect each hive"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify the feeding needs of each colony"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain stimulatory feeding"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Determine the appropriate season and time for feeding the bees:",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Assess the weather for drought"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify the appropriate seasons to feed bees."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify the appropriate time to feed bees."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Provide bee food for the bees immediately after every manipulation"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Select the appropriate types of feed and types of feeders for bees",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "List the types of feed and feeders for bees"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify the various types of bee feed and feeders"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain which type of bee feed is appropriate for each situation"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Feed the bees using selected feed and feeder for bees.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Prepare the chosen bee feed"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Carry out feeding the bees using the different types of bee feed and feeders."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Monitor bee activity and response to Feed, including: Observing bee behaviour and activity at the feeder; Checking for signs of disease or pest; Evaluating the effectiveness of the feed."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Adjust feed and feeder placement as needed, including: Changing the type or quantity of feed; Moving feeders to a different location within the apiary; Adjusting the frequency of feeder maintenance."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Maintain the bee feeders",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Explain the importance of cleaning and maintaining the bee feeders"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Maintain the bee feeders, including: Cleaning and sanitizing"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Ensure feeders are secured and accessible to bees"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/008/L2",
+      "title": "Bee Transfusion",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Select the appropriate methods of bee transfusion",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain Bee Transfusion."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify the need for bee transfusion, considering factors such as: Colony strain and health; Quen bee performance or presence; Diseases or pest outbreaks."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "List method of bee transfusion."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "State the advantages and disadvantages of each method."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Demonstrate each method of bee transfusion."
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Select the transfusion method to be used."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Prepare the necessary equipment and materials for transfusion",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify equipment and material for bee transfusion."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Prepare bee suit and veil"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Prepare smoker and fuel."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Prepare transfusion bee."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Identify the \u201creceiving\u201d hive.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the colonies that require bee transfusion."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Prioritise the needs of each colony"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Observe the bee reaction to the transfusion"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Prepare the \u201creceiving hive\u201d for bee transfusion.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "List the steps for preparation of \u2018receiving hive\u2019 for bee transfusion."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Prepare \u2018receiving hive\u2019 for bee transfusion"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Recognize the step for the donor hive to the receiver hive"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Select the procedure of donor hives",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Identify strong colonies."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Collect appropriate quantity of bees from donor hives."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Observe the reaction of bees collected."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Infuse the colony into the new hive and feed the bees"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Observe precautionary measures for bee transfusion.",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "List the precautionary measures"
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Explain the importance of precautionary measures."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Observe precautionary measures for bee transfusion."
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Perform bee transfusion using the selected method.",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Explain hygiene measures for collection of specimens of dead or diseased bees for testing."
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Observe hygiene while collecting specimens of dead or diseased bees for testing."
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Package specimens appropriately."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/009/L2",
+      "title": "Bee Transportation",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Prepare bees for transportation",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Prepare bees for transportation, ensuring: Bees are healthy and free from diseases; Quen bee is scurred and protected; Colony is camp and minimized destruction."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Select suitable transportation equipment, including: Bee escaped or clearing device; Transportation case of boxes; Ventilation and shading materials"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Secure transportation equipment for transit, ensuring: The equipment is properly pasting and secured; Bees are protected from wind, sun, and rain; Equipment is surely labelled and identified."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Select method of transporting the bee colony",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Outline the methods of colony transportation"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Describe the methods of colony transportation"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify the methods suitable for each transportation process."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "List the necessary precautions for colony transportation",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Outline the precautionary measures for colony transportation."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Prepare the vehicle and the escorts for the transportation of colonies"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Prepare the hand sprayer for the bees"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Describe the procedure for using the hand sprayer on the bees while transporting"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Prepare the new site for placement of the transported colonies",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Place each hive stand at the appropriate distance in the new site."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Place the new hive entrance to align with the receiver donor hive."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Prepare the operation in sequence order."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Transport the colonies to the new site",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Provide the essential needs of the bees while transporting the colonies"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Apply the necessary safety precautions for transporting the colonies."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Load the hives appropriately on the vehicle"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Transport hives to the new site."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Place the transported bee colony properly in the new site.",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Transfuse the transported bee colony appropriately into the hive in the new site."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Feed the bees."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Open the hive\u2019s entrance to release the bees when appropriate."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/010/L2",
+      "title": "Honey bee Pest and Disease Control",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Identify the bee pests, diseases and possible sources of poisons in the colonies",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Inspect the bees, frames, combs and brood for presence of disease or pest infestation."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify infected or infested bee colonies."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify poisoned bee colonies."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Determine the most appropriate method of pest and disease control to employees.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "List the methods of pest and disease control"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain each method of pest and disease control"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify the various bee pests"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Identify the signs and symptoms of bee diseases"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Apply the preventive measures against entry of pests into the hives.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "List the measures for prevention of pests in hive."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain the methods for prevention of pests in hive."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Demonstrate the methods of prevention of pests in the hive."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Apply the methods of prevention of pests in the hive."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Apply the preventive measures against entry of diseases into colonies.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "List the diseases of the brood and adult-bees."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain the characteristics and mode of transfer of brood and adult-bee diseases."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Explain the various methods of prevention and treatment of brood and adult-bee diseases."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Demonstrate the methods of prevention and treatment of brood and adult-bee diseases."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Apply the methods of prevention treatment of brood and adult-bee diseases."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Apply the preventive measures against poisoning of colonies.",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Identify signs and symptoms of bee poisoning."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Remove possible sources of poisons from and around the apiary."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Provide clean water in the apiary."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Place the hives away from harmful environment (eg. Areas of industrial chemicals or agrochemicals.)"
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Apply hygienic measures when feeding the bees"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Detect pests and diseases in the colony",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Explain the manifestations of various pests and how they affect bee colonies and bee products."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Identify possible manifestations of various pests in a colony."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Explain the manifestations of various diseases and how they affect bee colonies and bee products."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Identify possible manifestations of various diseases in a colony."
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Treat detected bee diseases",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Apply the appropriate and available treatment to infected bee colonies."
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Take the necessary preventive measures for the transfer of disease to other colonies."
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Inspect the treated colonies and verify their response to the treatment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/011/L2",
+      "title": "Queen Rearing",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Identify potential Queen donor colony.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the various methods of producing queens"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain the various methods for producing queens"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Demonstrate the various methods of producing queens"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain the advantages and disadvantages of each method"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Select most appropriate method to use"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Inspect the starter colony to identify queen traits"
+            },
+            {
+              "pc_code": "1.7",
+              "description": "Identify strong starter and nursing colonies"
+            },
+            {
+              "pc_code": "1.8",
+              "description": "Identify nucleus colonies"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Prepare the necessary tools for queen larvae transplant.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify larvae transplant equipment/tools"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain the functions of larvae transplant equipment/tools"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain queen larvae transplanting methods"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use larvae transplant equipment/tools to transplant larvae"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Select queen cells",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain types of queen cell stages"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify queen cell stages"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain importance of queen cells to queen rearing"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Explain queen cells/ larvae transplanting procedures"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Explain egg brooding days."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Explain egg to brooding stages."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Design timetable of actions on queen rearing",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "List the actions to be taken and their specific time"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain the importance to time adherence"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Draw out timetable specified actions to be taken at any specific time."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Know the contributory factors during queen rearing",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Explain how the contributory factors affect the quality of the produced queens"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Observe the contributory factors to produce strong queens"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Observe the reaction after queen rearing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/012/L2",
+      "title": "Honey harvesting method and equipment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the process of honey harvesting.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the importance of proper honey harvesting and processing techniques."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe the different types of honey and their characteristics."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify common pests and diseases that can affect honey quality."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain the importance of quality control and safety in honey harvesting and processing."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Carry out proper Honey Harvesting:",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the signs of a honey flow and determine when to harvest honey."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Prepare the bee colony for honey harvesting, ensuring the queen is secure and the bees are calm."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Extract honey from the honeycomb using manual or mechanical extractors, minimizing damage to the comb."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Handle honey in a way that maintains its quality, purity, and safety for human consumption."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Use Beekeeping Equipment:",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify beekeeping equipment, including: Hives; Frames; Extractors; protective clothing."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Assemble and disassemble beekeeping equipment correctly, ensuring all parts are secure and functional."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Use beekeeping equipment safely and efficiently, following best practices and manufacturer instructions."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Troubleshoot common issues with beekeeping equipment, performing repairs or replacements as needed."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Observe Safety and Best Practices:",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Demonstrate awareness of potential hazards associated with honey harvesting and beekeeping equipment, taking steps to mitigate risks."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Follow best practices for beekeeping, including: integrated pest management; disease control; environmental sustainability."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Maintain accurate records of honey harvesting, equipment maintenance, and bee colony health."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Participate in continuous learning and professional development to stay up to date with industry developments and best practices."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Package Honey accurately",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Clean honey to remove impurities and debris."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Package honey in a way that maintains its quality and purity."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Label honey containers accurately, including information on the honey's origin and quality."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Store honey in a way that maintains its quality and purity, including controlling temperature and humidity."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Observe Quality Control on honey.",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Conduct basic quality control checks on honey, including: testing for moisture content; purity."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Respond to potential safety hazards when harvesting and processing honey."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Follow proper sanitation and hygiene practices when handling honey and equipment."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Maintain accurate records of honey harvesting, processing, and quality control."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -69,6 +69,7 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | Autobody Works | ✅ | ✅ | ✅ | | |
 | Automobile Mechanics | ✅ | ✅ | ✅ | | |
 | Baking and Confectioneries | ✅ | ✅ | ✅ | | |
+| Beekeeping Practice | ✅ | ✅ | ✅ | | |
 | Blacksmithing | ✅ | ✅ | ✅ | | |
 | Carpentry and Joinery | ✅ | ✅ | ✅ | | |
 | Cereal Crop Production | ✅ | ✅ | | | |

@@ -1,0 +1,866 @@
+{
+  "trade_name": "NOS Beekeeping Practice",
+  "level": 1,
+  "units": [
+    {
+      "code": "AGR/BKP/001/L1",
+      "title": "Work Safely in Beekeeping Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Work safely in Beekeeping Environment.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain safe work practices along the Beekeeping production value chain"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify safety signs and symbols in Beekeeping processing facilities"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Provide safety signs and symbols correctly"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Demonstrate safe work practices and instructions in Beekeeping processing facilities"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Operate in accordance with health and safety practices"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Comply with safety standards in Beekeeping processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify work environment hazards"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "State types of hazards and risks in Beekeeping processing facilities"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "State safety standards in Beekeeping processing facilities"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use safety tools, materials and equipment in Beekeeping processing facilities"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Use personal protective equipment (PPE) in Beekeeping processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the types of PPEs"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Select appropriate PPE"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Demonstrate the use of PPE"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Maintain PPE before and after use"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Respond to accidents/injury in Beekeeping processing",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Locate first aid facility."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Use basic dressing materials."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Report accident/injury to the appropriate supervisor"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Apply safe work habit and clean work environment in Beekeeping processing",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Use safe access in the work environment"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Use exit routes in the work environment"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Identify appropriate working tools, materials and equipment"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Use tools and equipment safely in accordance with the supervisor\u2019s instructions"
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Return all tools, equipment materials for appropriate storage."
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Carry out general housekeeping of work environment"
+            },
+            {
+              "pc_code": "5.7",
+              "description": "Dispose all wastes appropriately to designated waste facilities"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Comply with standards of lifting, loading/off-loading and stacking of materials in Beekeeping processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Load and offload materials without using mechanical assisted lifting techniques."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Load and offload material using mechanical assisted lifting techniques."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Stack materials correctly"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/002/L1",
+      "title": "Communicate Effectively in Beekeeping Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Apply the use of a non-complex communication system in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use a verbal means to pass on necessary information"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Use non-verbal means to convey necessary information"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Interpret symbols and signs appropriately"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the sources of information in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the source of information in the work environment"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Use the different information flow systems in a work environment"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use information gathered to avoid challenges in a work situation"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Report findings appropriately in accordance with laid down procedures in the work environment i.e. Cards, Flip Chart"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Use simple communication gadget"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Use various means of communication in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Locate the various communication equipment in the work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use effectively the various communication equipment in a work environment"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Pass information effectively to the right personnel"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Follow instructions in line with ethics of the work environment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/003/L1",
+      "title": "TEAMWORK IN BEEKEEPING PRACTICES",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand positive working relationship with colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the need for developing positive working relationship with colleagues"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain the importance of relating with other people in a way that makes them feel valued and respected"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Assist team members in lifting, carrying and stacking bee equipment."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain the report procedure to the appropriate personnel when request for assistance fall outside area of responsibility."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate information to colleagues about individual work that may affect team work."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the responsibilities within the team.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Describe your own roles and responsibilities within a team"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Evaluate individual tasks in line with the team\u2019s rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain the effectiveness of Participation in teamwork."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Comply with the organisational policy",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain organizational code of conduct"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Explain the organizational standard in bee keeping"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Adhere strictly to instructions given by the Management"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/004/L1",
+      "title": "Fundamentals of bees and Beekeeping practice in Nigeria",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand Bee Species and Bee casts",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Describe characteristics of bee species"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe bee casts"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify bee casts"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Understand the Biological Life of Bees",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain the biological life of bees"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify the biological stages of bee development in the 3 casts."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain the role of bee space in bee nest"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Identify the three sizes of cells in the comb"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Understand Division of duties in the bee colony",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Enumerate the duties of the queen"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Enumerate the duties of the worker bees"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Enumerate the duties of the drones"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Understand Communication of bees",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "List the chemical stimuli of communication of bees"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Describe the mechanical stimuli of communication of bees."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Explain the navigation of bees."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/005/L1",
+      "title": "Fundamentals of Beekeeping method and hive types",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Select preferred beekeeping method",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "List beekeeping methods"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Differentiate between the beekeeping methods."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain the advantages and disadvantages of each beekeeping method."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Select the most suitable beekeeping method."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Carry out beekeeping using the method selected in 1.4"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Select preferred type of hives",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "List the different types of hives"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify the types of hives for each method mentioned in 1.3"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Select the most suitable hive in accordance with the chosen beekeeping method."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Understand the construction of various types of hives.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Outline the specifications for the different types of hives."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Describe the construction techniques for various types of hives."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Construct different types of hives."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/006/L1",
+      "title": "Establishment of an Apiary for beekeeping",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Prepare for apiary Installation for hives.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify appropriate vegetation area for apiary."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Provide appropriate vegetation area for apiary."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Create a safe path - way in the apiary."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Provide water spots in the apiary."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Create fire tracing outside the apiary."
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Identify wind protection area (s)"
+            },
+            {
+              "pc_code": "1.7",
+              "description": "Identify the appropriate shade area for installation of the hives"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the procedure of securing the apiary.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Fence the apiary if possible."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Construct fire-tracing for the apiary"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain the importance of providing adequate security in the apiary."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know the preparation of the apiary for proper placement of hives.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Cut grasses within and around the hive location (s)."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Carry out the cutting of low tree branches near the hives."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Provide shade for hives during peak hours of heat."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Carry out the installation of hives.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Place hives in the apiary"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Set the hives in appropriate position"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Distance the hives from each other"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Provide landmarks for each hive."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Take precautionary measures to protect exposure of hives to pests, diseases and other enemies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/007/L1",
+      "title": "Fundamentals of Bee Keeping Safety and Security",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Use protective gears correctly.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the types of protective gears"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Inspect the condition of the protective gears"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Wear the protective gears"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Demonstrate the maintenance of protective gears."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Use smoker with appropriate and adequate fuel.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain the functions of smoker"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Confirm the functionality of smoker"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Select the appropriate and adequate amount of fuel for the smoker."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Light up the smoker."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Use the functional smoker."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Smoke hives adequately before inspection.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Observe the kind of smoke produced from the smoker."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Monitor the reaction of the bees during smoking."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain the dos and don\u2019ts of smoking the bees."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Carryout purposeful actions during bee inspection.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Describe the purpose of inspection of each beehive."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain the procedures for inspection."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Inspect beehives according to laid down procedures."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Handle the combs gently and be time conscious."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Avoid exposure of combs to sun, bee robbers and other enemies."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Secure the apiary",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Explain the importance of fencing apiary"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Describe various methods of fencing the apiary."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Explain the Importance of engaging security personnel to guard the apiary."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "List possible causes of fire hazards in the apiary."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "State fire tracing methods"
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Carry out fire tracing\u2019 methods"
+            },
+            {
+              "pc_code": "5.7",
+              "description": "Describe fire beaters"
+            },
+            {
+              "pc_code": "5.8",
+              "description": "List fire extinguishing equipment and tools such as: Fire hoses; Fire hydrants; Nozzies and tips; Fire trucks; Fire pumps; Ladders"
+            },
+            {
+              "pc_code": "5.9",
+              "description": "Identify fire extinguishers such as: Water extinguisher; Foam extinguisher; Dry chemical extinguisher; Halon extinguisher etc"
+            },
+            {
+              "pc_code": "5.10",
+              "description": "Identify fire extinguishing materials."
+            },
+            {
+              "pc_code": "5.11",
+              "description": "Demonstrate the use of fire extinguishing materials to put off fire."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Acquire basic first aid skills and the first aid supplies.",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Explain the Importance of first aid in beekeeping."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "List first aid interventions needed for various beekeeping accidents."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Identify the basic first aid supplies for beekeeping accidents"
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Demonstrate the use of first aid methods and supplies."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGR/BKP/008/L1",
+      "title": "Baiting and Colonization",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Select the preferred method of baiting",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain baiting"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "List the methods of baiting in accordance with the types of hive being used for beekeeping."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain the preferred method of baiting."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify baiting tools"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Prepare the baiting materials and tools.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the baiting materials"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Select preferred baiting materials."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Prepare the baiting materials"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Apply the baiting materials to the bee trap.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Apply baiting materials to bee trap or hive."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Observe the hive or bee trap"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Maintain bee trap."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Place the baited hives/bee traps appropriately.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Determine the appropriate position to place the bee trap or hive."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Observe the rules for appropriate placement of bee trap or hive."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Demonstrate placement of baited bee traps or hives appropriately"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Inspect the bee trap weekly.",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Explain the importance of inspecting the bee trap weekly."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Inspect the baited trap"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Carry out routine inspection of baited trap."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Source colonies from other sources such as the natural nests of bees or \u2018packaged bees.",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "List the sources of obtaining bee colonies"
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Identify the sources of obtaining colonies"
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Select the sources of obtaining bee colonies."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Obtain bee colonies from their natural habitats"
+            },
+            {
+              "pc_code": "6.5",
+              "description": "List possible sources for obtaining packaged bees"
+            },
+            {
+              "pc_code": "6.6",
+              "description": "Identify the cost of each source of packaged bees."
+            },
+            {
+              "pc_code": "6.7",
+              "description": "Select the source of obtaining packaged bees"
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Transplant the trapped colony to the permanent hive if needed.",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Observe the bee trap to confirm if colonization has taken place."
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Prepare the permanent hive and other materials for transplant."
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Transplant obtained colonies and combs to the permanent hive."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
