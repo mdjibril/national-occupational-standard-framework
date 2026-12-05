@@ -1,0 +1,610 @@
+{
+  "trade_name": "NOS Landscaping",
+  "level": 2,
+  "units": [
+    {
+      "code": "CON/LSP/001/L2",
+      "title": "HEALTH, SAFETY AND ENVIRONMENT",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the Regulations and Safety Requirements in Landscaping Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "State the basic safety rules in Landscaping operations"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "List the Personal Protective Equipment (PPE) used in Landscaping operations"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify Personal Protective Equipment (PPE) used in Landscaping operations"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Work safely to protect self and others"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Hazards Involved in Landscaping Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "List the common hazards associated with Landscaping operations"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "List the causes of hazards involved in Landscaping operations"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain the precautionary measures against natural hazards"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know the Measures taken against Hazards in Landscaping Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain how to prevent hazards in Landscaping operations"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify common safety signs used in Landscaping operations"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain the importance of safety signs to prevent hazards in Landscaping operations"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "List First Aid procedures for specific risk"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know the use of Safety Tools and Equipment in Landscaping Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify Personal Protective Equipment (PPE) applicable to Landscaping operations"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Wear appropriate Personal Protective Equipment (PPE) while carrying out Landscaping operations"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe precautionary measures against hazards during Landscaping operations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/002/L2",
+      "title": "COMMUNICATION",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know Non-Complex Communication System in a Work Environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use verbal means to pass on necessary information"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Use non-verbal means to convey necessary information e.g. body language, signs"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Interpret symbols and signs appropriately"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know how to Identify the Sources of Information in a Work Environment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the sources of information in the work environment"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Relate effectively with the source of information"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use the different information flow systems in a work environment"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use information gathered to avoid challenges in a work situation"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Report findings appropriately in accordance with laid down procedure in the work environment"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know the use of Various Communication Means in a Work Environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Locate the various communication equipment in the work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use effectively the various communication equipment in a work environment."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Pass information effectively to the right personal."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Pass information effectively using symbols, signs and codes."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Obey instructions in line with ethics of the work environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/003/L2",
+      "title": "TEAMWORK",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know how to Develop Positive Working Relationships with Colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the need for developing positive working relationships with colleagues"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Recognize the importance of relating with other people in a way that makes them feel valued and respected"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Assist team members when required."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Report to the personnel when request for assistance fall outside own area of responsibility"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate information to colleagues about own work that might affect others"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know how to Take Responsibility Within the Team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize own role and responsibilities within the team"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Perform individual tasks in line with the team rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Participate effectively in teamwork."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know how to Comply with Policy of Organisation",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Work in line with organizational standard"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use organizational code of practice"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain organizational code of conduct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/004/L2",
+      "title": "TOOLS AND EQUIPMENT PRESERVATION AND MAINTENANCE",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the Cleanliness of Tools and Equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Describe the maintenance and cleaning activities of tools and equipment"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain safe cleaning practice of tools and equipment"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Assist in timely cleaning inspection of tools and equipment"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Proper Handling of Tools",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Assist to inspect for dirt, debris, rust or damage during cleaning"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify damage tools"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Adhere strictly to safety rules on the use of tools"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Isolate damage tools for repair"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know Maintenance of Tools",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Clean, brush, wipe and wash tools"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Lubricate equipment"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Sharpen equipment and tools"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Tidy up and organise tools for easy access and safety"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know how to Store Equipment and Material",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Comply with supervisor\u2019s instruction on materials/equipment storage"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Describe methods of storing materials."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe methods of storing equipment"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Store tools in designated dry and secure location"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/005/L2",
+      "title": "SITE PREPARATION FOR LANDSCAPE CONSTRUCTION",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know Site Preparation Techniques.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the procedure of site preparation"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Clear vegetation and debris in accordance with project requirements."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify utilities and underground hazards."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Mark utilities and underground hazards."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know how to use Hand and Basic Powered Tools Safely and Effectively.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "List types of hand tools"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify types of hand tools"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "List types of powered tools"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Identify types of powered tools"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Use appropriate tools to dig, level and compact soil to specification."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know how to Clear and Level Sites according to Plans and Specifications.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Work within defined tolerances and timelines."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Assist in levelling sites according to specifications"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Dispose waste accordingly"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Detect problems with ground conditions"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Report problems with ground conditions to a supervisor promptly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/006/L2",
+      "title": "PLANTING AND TURFING",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know Basic Plant Types and Planting Techniques.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify plants/turf based on a planting schedule."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Select correct plants/turf based on a planting schedule."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain purpose of different species of plants"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain adaptability of different species of plants"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Describe how to combine colour size and bloom time"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Observe plant survival and growth rate"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know how to Prepare Planting Beds and Turfing Areas.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain site conditions for planting and turfing"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Position plants/turf with appropriate spacing and orientation."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Prepare planting holes and beds to required depth and width."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know how to Plant, Turf and Water According to Specifications.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Lay turf tightly with edges abutting each other and rolled"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Water and mulch newly installed plants effectively."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Use hand tools safely and maintain cleanliness of the work area."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/007/L2",
+      "title": "HARD LANDSCAPING (PATHS, EDGING, FENCING)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know Materials used in Hard Landscaping.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify materials required for hard landscaping tasks."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Select appropriate materials required for hard landscaping tasks."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify required sizes for landscaping"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the Installation of Basic Structures",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Prepare and mark out areas for installation."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Support accurate laying of slabs, kerbs, or edging stones."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Assist with fence panel and post installation."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Maintain Tools and Follow Plans",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Clean tools and return to store after usage."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Update tools maintenance record"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Adhere strictly to maintenance manual"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/008/L2",
+      "title": "MAINTAIN SOFT LANDSCAPING FEATURES",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know how to Carry Out Seasonal Maintenance of Plants and Lawns.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Prepare maintenance schedule."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Prune shrubs and deadhead flowers using appropriate methods for shape and size control"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Mow lawns and edge turf areas neatly."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain the essence of weed control to prevent competition for nutrients"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Remove dead head flowers to promote continuous blooming"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Signs of Pests, Disease and Poor Health.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Carry out inspection of plants weekly for signs of pests and diseases"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Remove and destroy affected plants parts"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify signs of plant distress and report them."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Apply water and basic treatments (e.g. mulch, fertilizer) as directed"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know how to use Tools and Basic Machinery Safely.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Prepare tools maintenance schedule"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Check condition of gardening tools regularly"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Assist in keeping records of maintenance work."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

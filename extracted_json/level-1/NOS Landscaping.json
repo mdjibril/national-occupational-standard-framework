@@ -1,0 +1,546 @@
+{
+  "trade_name": "NOS Landscaping",
+  "level": 1,
+  "units": [
+    {
+      "code": "CON/LSP/001/L1",
+      "title": "HEALTH, SAFETY AND ENVIRONMENT",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the Regulations and Safety Requirements in Landscaping Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "State the basic safety rules in Landscaping operations"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "List the Personal Protective Equipment (PPE) used in Landscaping operations"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify Personal Protective Equipment (PPE) used in Landscaping operations"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Work safely to protect self and others"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Hazards involved in Landscaping Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "List the common hazards associated with Landscaping operations"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "List the causes of hazards involved in Landscaping operations"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain the precautionary measures against natural hazards"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know the Measures taken against Hazards in Landscaping Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain how to prevent hazards in Landscaping operations"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify common safety signs used in Landscaping operations"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain the importance of safety signs to prevent hazards in Landscaping operations"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "List First Aid procedures for specific risk"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know the use of Safety Tools and Equipment in Landscaping Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify Personal Protective Equipment (PPE) applicable to Landscaping operations"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Wear appropriate Personal Protective Equipment (PPE) while carrying out Landscaping operations"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe precautionary measures against hazards during Landscaping operations"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/002/L1",
+      "title": "COMMUNICATION",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know Non-Complex Communication System in a Work Environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use verbal means to pass on necessary information"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Use non-verbal means to convey necessary information e.g. body language, signs"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Interpret symbols and signs appropriately"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know how to Identify the Sources of Information in a Work Environment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the sources of information in the work environment"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Relate effectively with the source of information"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use the different information flow systems in a work environment"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use information gathered to avoid challenges in a work situation"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Report findings appropriately in accordance with laid down procedure in the work environment"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know the use of Various Communication Means in a Work Environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Locate the various communication equipment in the work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use effectively the various communication equipment in a work environment."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Pass information effectively to the right personal."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Pass information effectively using symbols, signs and codes."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Obey instructions in line with ethics of the work environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/003/L1",
+      "title": "TEAMWORK",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know how to Develop Positive Working Relationships with Colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the need for developing positive working relationships with colleagues"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Recognize the importance of relating with other people in a way that makes them feel valued and respected"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Assist team members when required."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Report to the personnel when request for assistance fall outside own area of responsibility"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate information to colleagues about own work that might affect others"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know how to take Responsibility Within the Team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize own role and responsibilities within the team"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Perform individual tasks in line with the team rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Participate effectively in teamwork."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know how to Comply with Policy of Organisation",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Work in line with organizational standard"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use organizational code of practice"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain organizational code of conduct"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/004/L1",
+      "title": "BASIC LANDSCAPING",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know Landscaping Terminology and Concepts",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Define landscaping"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe the features of landscape like hardscape (patios, walkways, walls, fences and other structures"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Describe the features of landscape softscape (trees, shrubs, flowers and turf)"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Describe types of water features (ponds, fountains, etc.)"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Planting",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify plants based on weather condition"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Describe basic watering methods"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Describe basic drainage method"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Carry out watering"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Carry out weed control"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know Landscaping Materials and Their Uses",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify different landscaping construction materials (stone, wood, concrete, kerbs, interlocks etc.)"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Describe the appropriate use of materials in 3.1"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Identify various sizes of hardscape materials"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know Landscape Maintenance and House Keeping",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Assist in carrying out plant care, \uf0b7 Pruning, \uf0b7 Fertilizing."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Assist in carrying out seasonal maintenance"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Assist in carrying out pest and disease control"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Clean tools and work area"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Dispose of waste after cleaning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/005/L1",
+      "title": "LANDSCAPING EQUIPMENT HANDLING AND STORAGE",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know Landscaping Equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "List types of mechanical equipment relevant to landscaping"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "List types of manual hand tools relevant to landscaping"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify manual hand tools relevant to landscaping"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify mechanical equipment relevant to landscaping"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Use hand tools and equipment relevant to hardscape"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Use hand tools and equipment relevant to softscape"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know Landscaping Materials",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "List relevant materials to Landscaping"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify relevant materials to landscaping."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Select materials for a hardscape"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Select materials for a softscape"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know how to Handle Material, Tools and Equipment use for Landscaping",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Comply with the given information to Move and handle tools and equipment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Select the required quality and quantity of resources needed for a particular job"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain the methods of moving and handling tools and equipment."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Explain how to load and unload materials and equipment."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Follow sequence of loading and unloading of materials"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know how to Store Landscaping Equipment and Materials",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Comply with supervisor\u2019s instruction on equipment/materials storage"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Describe how to store materials appropriately"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe how to store equipment appropriately"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "CON/LSP/006/L1",
+      "title": "SITE PREPARATION FOR LANDSCAPE CONSTRUCTION",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know Landscaping Site",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain landscaping site"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify tools and Equipment required for site clearance."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Carry out site clearance"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Assist in removing debris and existing structures"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Know the Design Layout for Landscaping",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Assist in setting out landscaped area"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Assist in mapping areas for hardscape"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Assist in mapping areas for softscape"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Assist in marking areas for hardscape"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Assist in marking areas for softscape"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Know Excavation of Earth Surface for Landscape Features",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain Excavation"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify basic tools used in excavation"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Follow instructions given by the supervisor to identify depth of excavation"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Assist in excavation to specifications"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Know Level and Compact Excavated Landscape Areas",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Explain levelling"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain filling"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Explain compaction"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Describe the procedures involved in filling, levelling and compaction of earth manually"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Describe the procedures involved in filling, levelling and compaction of earth mechanically"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Describe how to ensure care and precision to minimise future maintenance needs"
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Assist in levelling and compaction to a required gradient"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
