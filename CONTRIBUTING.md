@@ -76,6 +76,7 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | Child Care Development | | ✅ | | | |
 | Construction Equipment | ✅ | ✅ | | | |
 | Cosmetology and Beauty Therapy | ✅ | ✅ | ✅ | | |
+| Electrical Home Appliances | ✅ | ✅ | ✅ | | |
 | Electrical Installation Maintenance and Repairs | ✅ | ✅ | ✅ | | |
 | Fashion and Garment Making | ✅ | ✅ | ✅ | | |
 | Fibre Crop Production | ✅ | ✅ | | | |

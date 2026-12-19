@@ -1,0 +1,1282 @@
+{
+  "trade_name": "NOS Electrical Home Appliances",
+  "level": 3,
+  "units": [
+    {
+      "code": "ENG/HA/001/L3",
+      "title": "Customer Service Communication",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Use a non-Complex Communication System/language to Provide Excellent customer Service and communication",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Discuss protocols of receiving customer."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe non \u2013 verbal means of communication."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain ways of obtaining customer details."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Identify Customer Needs and Expectations",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Take customer complaints."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Documents customer needs."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Respond to customer request.as appropriate."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Communicate Repair and Maintenance Procedure to Customer",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain procedure of repairs to customer as appropriate"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Give appropriate time to trace fault in a given situation."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain the process of costing to customer."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Ensure the effective information flow to the customer."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Discuss time duration to repairs an item."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Communicate time to get feedback across to customer"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Document Customer Interactions and Feedback",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Take customers details."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Document details of appliance received from customer in appropriate template."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Document complain in appropriate template."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Maintain and Deploy Communication Equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Ensure that communication equipment are in good working condition."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Liaise with the maintenance unit to ensure that communication equipment are maintained regularly."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Liaise with appropriate authority to replace communication equipment in the event of loss or damage."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Ensure that communication equipment\u2019s are stored appropriately in a work environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/002/L3",
+      "title": "Occupational Health and Safety",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Maintain personal health and hygiene",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Ensure clean, smart and appropriate protective equipment are used in the work place"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Work safely at all times, complying with health and safety and other relevant regulations and guidelines (Nigerian factory Act for Health and Safety 2015, NIEEE Regulations, e.t.c)."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Attend to any cuts, grazes and wounds treated by the appropriate person."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Attend to illness and infection promptly"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Maintain personal health and hygiene",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Summarize own responsibility under the health and safety Act as relates to own occupation."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "State general rules on hygiene that must be followed."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "State correct personal protection equipment such as Head protection, Foot protection, Face and eye protection, Hand and Body protection and regulatory provisions."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Explain the importance of maintaining good personal hygiene."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Describe how to deal with cuts, bruises and wounds and why it is important to do so."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Maintain a hygienic, safe and secure workplace",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Discuss the importance of working in a healthy, safe and hygiene workplace."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Attend to any accidents or near accidents quickly and accurately"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Promote health, hygiene and safety procedures at work place"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Practice emergency procedures at work place"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Ensure that organizational security procedures are followed."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Ensure the disposal of waste and pollution control with organic and inorganic waste disposal methods."
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Promote sound and noise control using protection methods and guidelines."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Prevent hazards and maintain safe and secure work place",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Supervise identification of any hazards or potential hazards and deal with them correctly."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "State where information about health and safety in your workplace can be obtained"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe the types of hazards in the workplace that may occur and how to deal with them"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Identify hazards that can be dealt with personally and those that should be reported to appropriate authority"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Follow organizational procedures on how to warn others about hazards and why this is important."
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Describe the types of emergencies that may happen in the workplace and how to deal with them."
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Describe the use of first-aid equipment in work place"
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Describe how to Lift and handle heavy equipment in line with work environment procedure."
+            },
+            {
+              "pc_code": "4.9",
+              "description": "Describe organizational emergencies procedures, in particular fire and electric shock, and how these should be followed."
+            },
+            {
+              "pc_code": "4.10",
+              "description": "State the possible causes of fire and electric shock in the workplace."
+            },
+            {
+              "pc_code": "4.11",
+              "description": "Describe how to minimize the possibility of fire and electric shock in the workplace."
+            },
+            {
+              "pc_code": "4.12",
+              "description": "State where to find the fire alarms and how to set them off."
+            },
+            {
+              "pc_code": "4.13",
+              "description": "State the importance of following the fire electrical safety rules and regulations"
+            },
+            {
+              "pc_code": "4.14",
+              "description": "Describe organizational security procedures and why they are important"
+            },
+            {
+              "pc_code": "4.15",
+              "description": "State the importance of reporting all usual or non-routine incidents to the appropriate Authority"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/003/L3",
+      "title": "Team Work",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Demonstrate Positive working relationship with colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Discuss the importance of developing positive working relationships with colleagues."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Discuss the importance of relating with others in a way that makes them feel valued and respected."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Supervise team members when required."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Describe how to report to the appropriate personnel when the request for assistance fall outside area of responsibility,"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate information to colleagues about own work that might affect others."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Take responsibilities within the team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize own role and responsibilities within the team"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Perform individual tasks in line with the team rules and regulations"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Participate effectively in teamwork"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Compliance with policy of organisation",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Work in line with organizational standards"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use organizational code of conduct."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Communicate information to colleagues in compliance with policy of the organization"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/004/L3",
+      "title": "Application of Tools and Equipment (Used in Home Appliances Installation Maintenance and Repairs)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Use of Electrical Home Appliances Tools/Equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Apply appropriate hand tools to lose a given appliance."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Use of power tools used in home appliance maintenance,"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Describe power tools and hand tools."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Ensure tools and equipment are appropriately maintained."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Supervise the use of appropriate tools for the right job"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Application and maintenance of Tools in Home Appliances",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Supervise the use of workstation to remove a component from the PC board."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Supervise the Soldering of some component on PC board using the appropriate tools."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Describe the process of removing a component from the board."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Discuss the importance of good maintenance practice of tools and equipment."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Discuss the safety procedure in the use of hand and power tools."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Application of Measuring Instrument in Home Appliances Work",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Supervise the measurement of Supply voltage using appropriate instrument."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Determine the power consumption of a particular appliance."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "State the value of a resistor using the color code."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Supervise the testing of status of a capacitor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/005/L3",
+      "title": "Troubleshooting and Problem Solving in Home Appliances",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Troubleshooting and Diagnoses of Complex Faults",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Discuss causes of common complex fault with home appliances."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain how the fault in 1.1 can be avoided."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain the precaution to take in diagnoses of complex faults."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Discuss the equipment/tools to use in diagnoses of complex faults."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Describe the procedure of checking final repairs of complex faults of any home appliance before testing."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Use Problem-Solving Techniques to Resolve Fault",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Analyze the safety requirement on inspection of faults."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Supervise visual inspection of reported faults in any home appliance."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Discuss the effect of loosed contacts in home appliances."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Supervise testing of any home appliance components to trace faults."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Supervise replacement of bad components on any appliance."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Analyse Data and Information to Identify Root Causes",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Supervise the use of circuit diagrams to analyze manufacturers specifications on any home appliance."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Discuss where to find manufacturer's specifications of home appliance"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Discuss process of sourcing of parts to maintain home appliances."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Supervise the process of testing the functionality of new parts purchased before replacement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/006/L3",
+      "title": "Maintenance and Repairs of Fans and Blenders",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Use of Tools/ equipment to Maintain/Repair Fans",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Select the relevant tools used in maintenance and repairs of fans"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Remove the bushing of a given fan using appropriate tools."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Replace fan rotation gears."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Test fan coil resistance using the appropriate instruments,"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Maintenance and Repairs of Fans",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Describe the major components of fans."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Replace the capacitor of a Fan."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Describe common faults with fan bushing."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Diagnose problem of fan coil."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Carry out the Maintenance and Repairs of Blenders",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Supervise the use of appropriate tool to lose the casing of the blenders."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Describe the working principles of blenders."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Test the functionality of the Blender switch."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Supervise the replacement of the top blender rubber"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Supervise the replacement of the brush in a blender using appropriate tools."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/007/L3",
+      "title": "Maintenance and Repairs of Electric Cookers and Microwave Ovens",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know the Wiring System of Electric Cooker",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Supervise the sketched wiring circuit of one electric hot plate with a switch."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Determine the right type of supply cable to use for a four-burner cooker."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain the type of cables used in wiring cooker hot plate"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Calculate the value of the fuse in a given cooker"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Testing of Component in Electric Cooker",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Supervise test to confirm the earth leakage on a cooker."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Confirm the condition of a hot plate."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Ensure appropriate cables are used for a particular cooker."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Describe the functionality of cooker switch."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Test the functionality of the indicator light in a cooker."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Supervise the test on the functionality of thermostat switch of cooker where applicable."
+            },
+            {
+              "pc_code": "2.7",
+              "description": "Check documented findings and readings in appropriate template."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Perform Testing of Components in Microwave Oven",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Check the functionality of the fuse in a Microwave oven."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Determine the rating of the fuse in a Microwave oven."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Supervise the continuity test of the transformer coils used in Microwave ovens."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Discuss the functionality of the capacitor in a Microwave oven."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Ensure the use of appropriate tools and equipment for Microwave oven work."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Explain the process/protocol of testing the element of microwave element."
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Explain hazards in testing the element of microwave oven."
+            },
+            {
+              "pc_code": "3.8",
+              "description": "Diagnose the functionality of the sensors in microwave ovens."
+            },
+            {
+              "pc_code": "3.9",
+              "description": "Describe the conditions of the plate rotation motors."
+            },
+            {
+              "pc_code": "3.10",
+              "description": "Check that the readings and findings are documented on an appropriate template."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/008/L3",
+      "title": "Maintenance and Repairs of Washing Machine and Dish Washer",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Use Appropriate Tools to Servicing Washing Machine",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use the required tools for servicing and maintenance of Washing Machine."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Supervise the use of appropriate tools to lose the filter of a particular washing machine"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Describe the instrument use in losing the belt"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Demonstrate the servicing of Washing Machine",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Supervise the removal of Filter in a washing Machine using appropriate tools."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Describe how to loose washer plate of washing Machine using appropriate tools"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Discuss how to service the washing spinner of a washing Machine"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Replace the drainage hose of a washing machine"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Confirm belt condition and the recorded findings"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Demonstrate the ability to maintain the control/control Panel of Washing Machine",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Describe all the functions on the control panel"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Inspect for water spillage on the control panel"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Diagnose the functionality of water level sensor in washing machine"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Check the functionality of the sensor in Direct Drive (DD) motor"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/009/L3",
+      "title": "Maintenance and Repairs of Flat Screen Television (TV)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Locating Components of Flat Screen TV",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Check the power board of flat screen TV."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe how to remove the sound board of flat screen TV."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "State the functions of the main board of flat screen TV."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Discuss the different types of flat screen TV."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Diagnosis of Parts in Flat Screen TV Set",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain the function of the power board of flat screen TV."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Trace the fault of rectifier in the power board."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Describe common fault in the picture board of flat screen TV."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Supervise the replacement of back light of an LED TV."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Diagnose problem of poor sound in flat screen TV."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Discuss the common problem of main board of flat screen TV."
+            },
+            {
+              "pc_code": "2.7",
+              "description": "Supervise the replacement of picture board."
+            },
+            {
+              "pc_code": "2.8",
+              "description": "Discuss the major differences in the operation between LED, OLED and QLED."
+            },
+            {
+              "pc_code": "2.9",
+              "description": "Describe handling of flat screen TV to avoid breaking of the screen."
+            },
+            {
+              "pc_code": "2.10",
+              "description": "Describe how to replace flat Screen TV using appropriate tools."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Blocks of Printed Circuit Board (PCB) in Flat TV Set",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Supervise how to remove the power Board of flat screen TV."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Describe the functions of semiconductors in picture Board of a flat screen TV."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Describe the process of tracing/removing the LED for the screen of LED TV."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Describe the difference between the main board of LED TV and Plasma TV."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Describe the tools used in repairs of Flat screen TV."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/010/L3",
+      "title": "Dismantle and Assemble of Air-Conditioning System",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Understand dismantling an air-conditioning unit",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify tools and equipment for dismantling operation."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Demonstrate the procedure for the dismantling of the Air-conditioning systems."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Describe the safety measures to take while dismantling the Air-conditioners."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Discuss how to recycle refrigerant properly."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Discuss how to service the different parts of the Air-conditioner after dismantling."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Partial dismantling of an air-conditioning system",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain partial dismantling."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify the reason for the partial dismantling of the Air-conditioning system."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify the components to be dismantled for partial dismantling in air \u2013conditioning system."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Assembling of an air \u2013 conditioning system",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain safety precautions associated with assembling of air-conditioning system"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Assemble four major components of Air-conditioning system i.e compressor, condenser, expansion valve, and evaporator."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Describe the steps to follow for assembling an air conditioning."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Verify the wiring connections of the assembled air conditioning"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Explain the laid down procedures to safeguard self, others and the environment."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Carry out post-assembling tests in refrigeration and air-conditioning",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Check for leaks in all pipe connections."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Test \u2013 run the assembled components."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Confirm if there are leakages,"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Inspect the operational condition and record findings"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/011/L3",
+      "title": "Compressor Lubrication Oil Charging and Testing",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Demonstrate knowledge of refrigeration oil charging",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the safety precautions involve in charging lubrication oil in the refrigeration system,"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Apply the techniques in charging oil lubricant in refrigeration."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify the instruments used for charging lubrication oil in refrigeration."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Charging of compressor lubrication oil."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Understand the types of refrigeration compressor oil",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain the types of lubrication oil in refrigeration system."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain the splash method of lubrication oil in refrigeration,"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain the force feed method of lubrication oil in refrigeration."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Identify factors to be considered when selecting lubrication oil."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Understand the knowledge of general properties of refrigeration lubrication oil",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain the general concept of refrigeration lubrication oil."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify the physical properties of lubrication oil."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain the chemical properties of lubrication oil."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/012/L3",
+      "title": "Electrical/Electronic Control Devices used in Refrigeration and Air-Conditioning",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Handling electrical/ electronics control devices, in R & AC work",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "State the functions of the Electrical/Electronic control devices."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Differentiate between electrical devices and electronic control."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Follow the safety precautions and manufacturer guide to repair or replace faulty components."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Explain the steps to be followed in the installation and maintenance of electrical control devices in R & AC systems."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Servicing of refrigeration and air-conditioning systems",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Ensure cleanliness of the entire electrical components of the refrigeration equipment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Check the debris buildup on the entire electrical components."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Check the following electrical components: contactors, thermostat, coils, motor etc."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Ensure that the fan control is operating correctly."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Identify electronic devices/components used in air conditioning equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain electronics control devices in refrigeration and air conditioning."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify microcontrollers in air conditioning equipment."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Describe the following devices: temperature sensors and pressure sensors."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Identify the function of humidity sensors in refrigeration and air conditioning."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Repairing of electrical components in refrigeration and air conditioning",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Carry out the installation of the thermostat."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Carry out replacement of voltage transformers."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Explain the function of the following devices: timer and counters."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Carry out the replacement of the current transformers."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/013/L3",
+      "title": "Circuit diagram as applied in refrigeration and air conditioning",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Demonstrate knowledge of common circuit diagrams in refrigeration and air-conditioning system",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the importance of circuit diagrams in refrigeration and air conditioning systems."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Understand symbols and conventions used in the circuit diagram."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Outline types of circuit diagrams in refrigeration and air conditioning systems."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Interpret the circuit diagrams of the refrigeration systems."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Demonstrate the knowledge of each component in the circuit diagram of refrigeration",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain the circuit diagram of a compressor."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain the entire electrical circuit of a refrigerator."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Describe the entire electrical circuit of an air conditioning unit."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Describe the exploded circuit diagram of a thermostat."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "State the reason why a circuit diagram is important in refrigeration and air-conditioning."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Apply circuit reading and observation",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Read the complete circuit of an air conditioning."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Read the complete exploded diagram of the refrigerator to trainees."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Interpret wiring and piping schematics for the refrigeration units."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Read circuit diagram",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify signs a labeling on the circuit diagrams."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain the circuit diagram and description."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe procedures for understanding compressor capacity."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Use circuit diagram to diagnose system malfunction."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "ENG/HA/014/L3",
+      "title": "Construction of Cold Room",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Know cold room and cold storage",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain the functions and importance of cold rooms in the refrigeration industry."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "State the key features of a cold room."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Explain the major components of cold room."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Describe the procedures to follow for the construction of the cold room and cold storage",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain the difference between a cold room and cold storage."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify various components of the cold room and their functions."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Explain how the construction of the cold room differs from the ordinary refrigeration systems."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "State the step-by-step procedure for the construction of the cold room."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Carryout construction of a cold-room",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Demonstrate the method of building a cold room."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Demonstrate the Installation of the evaporating units."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Demonstrate the Installation of the condensing unit."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Demonstrate the Installation of the compressing unit."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Construct a cold room."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
