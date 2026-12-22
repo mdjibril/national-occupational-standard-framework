@@ -1,0 +1,1572 @@
+{
+  "trade_name": "NOS Automotive Mechatronics",
+  "level": 5,
+  "units": [
+    {
+      "code": "NADDC/AM/L5/010",
+      "title": "COMMUNICATION PROCESS IN AN AUTOMOTIVE ENVIRONMENT",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Non-complex communication system in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use a simple verbal means to pass on necessary information."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Use non-verbal means to pass on necessary information e.g. body language."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify and explain symbols and signs appropriately."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Information source identification in a work environment.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the source of information in an organisation and work environment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Relate appropriately with the source of information."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use the various information flow systems in a work environment."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use information sources to address challenges in a work environment."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Communicate findings in accordance to procedure in a work environment."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Use of communication methods in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the various methods of communication in the work environment."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use effectively, the various methods of communication in a work environment and communicate effectively to the right personnel."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Observe information effectively using symbols, signs and codes."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Observe instructions in line with ethics of the work environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/011",
+      "title": "TEAM WORK",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Positive working relationship with colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the need for developing positive relationship with colleagues."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Recognize the importance of relating with other people in a way that makes them feel valued and respected."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Assist team members when required."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Report to the appropriate personnel when request/requesting for assistance fall outside area of responsibility."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate information to colleagues about own work that might affect others."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Take Responsibilities within the team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize own role and responsibilities within the team."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Perform individual tasks in line with the team rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Participate effectively in teamwork."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Compliance with organisational policies",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Work In line with organizational standard and structure."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use organizational code of practice."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain organizational code of conduct."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/012",
+      "title": "HEALTH AND SAFETY IN AUTOMOTIVE INDUSTRY",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Maintain personal health and hygiene",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "State responsibilities within Health and Safety Act as it relates to own occupation."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "State general rules on hygiene that must be followed as approved by regulations"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "State correct personal protection equipment such as Head Protection, Foot Protection, Hand and body protection as approved by regulations."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "State the importance of maintaining good personal hygiene."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Describe how to deal with cuts, grazes and wounds and why it is important to do so."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Personal health and hygiene",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Wear clean, smart and appropriate personal protective equipment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Work safely at all times, complying with health and safety regulations and guidelines."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Demonstrate how cuts, grazes and wounds treated by the appropriate personnel."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Report accidents, illness and infection promptly to the appropriate personnel."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Maintain a hygienic, safe and secure workplace",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "State the importance of working in a healthy, safe and hygienic workplace"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Report and document accidents or near miss quickly and accurately to the appropriate personnel."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Follow health, hygiene and safety procedures during work."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Practice emergency procedures during work."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Follow organizational security procedures."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Ensure effective waste management by proper disposal of organic, inorganic and hazardous waste."
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Adhere to sounds and noise control measures."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Prevention of hazards in the work place",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify any hazards or potential hazards and deal with them correctly."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain where information about health and safety in your workplace can be obtained."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe the types of hazard in workplace that may occur and how to deal with them."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Explain hazards that can be dealt with personally and those that should be reported to appropriate personnel."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Explain how accidents and near misses should be reported.."
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Describe the types of emergencies that may happen in the workplace and how to deal with them."
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Explain where to find the first-aid kits and who the registered first aider is in the work place."
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Explain safe lifting and handling techniques that should be followed."
+            },
+            {
+              "pc_code": "4.9",
+              "description": "Explain other ways of working safely that are relevant to own position and why they are important."
+            },
+            {
+              "pc_code": "4.10",
+              "description": "Describe organizational emergencies procedure, in particular fire, and how these should be followed."
+            },
+            {
+              "pc_code": "4.11",
+              "description": "State the possible causes for fire outbreak in the workplace."
+            },
+            {
+              "pc_code": "4.12",
+              "description": "Describe how to minimize the possibility of fire outbreak in the workplace."
+            },
+            {
+              "pc_code": "4.13",
+              "description": "State where to find fire alarms and how to trigger them."
+            },
+            {
+              "pc_code": "4.14",
+              "description": "Identify the location of a muster point in a workplace and state its importance"
+            },
+            {
+              "pc_code": "4.15",
+              "description": "State why a fire outbreak should never be approached unless it is safe to do so."
+            },
+            {
+              "pc_code": "4.16",
+              "description": "State the importance of following the fire safety laws."
+            },
+            {
+              "pc_code": "4.17",
+              "description": "Describe the organizational security procedures and why these are important."
+            },
+            {
+              "pc_code": "4.18",
+              "description": "Explain the importance of reporting all usual or non-routine incidents to the appropriate personnel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/001",
+      "title": "DESIGN AND INNOVATIONS IN AUTOMOTIVE INDUSTRY",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Concepts and principles of design and innovations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Define the key concepts of design and innovation as they find application into automotive industry."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain principles of design and innovations using examples."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify the needs for carrying out design and innovation."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Describe qualities of good design and innovations."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Explain the characteristics of a good design."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Emerging design and innovations",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify major areas of innovations taking place in automobile industry."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Describe major new developments in automotive design and innovations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Enumerate the challenges of new technologies locally and beyond in design and innovations."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Justify the need for innovations."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Discuss the factors militating against design and innovations."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Design process, analysis and experimental testing",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify problems with the product or customer requirements."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Obtain relevant information for the design of the product and its functional specifications."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Carry out survey regarding the availability of similar products in the market."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Preliminary and scale models, prototypes design solution, descriptions and final report",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Make simple sketches and drawings of the product."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Construct prototype of a chosen design."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Construct a prototype of the design."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Test the prototype and make improvements"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Perform functional tests to verify and possibly modify the design"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Make final report about the design"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/002",
+      "title": "MOTOR VEHICLE SPARE PARTS SALES AND MANAGEMENT",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Health, Safety and Environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Maintain a healthy and safe work environment"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Discuss security/safety measures for motor vehicles to be sold."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Discuss security/safety measures for spare parts to be sold."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Carryout motor vehicle and spareparts sales in accordance with workplace policy."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Motor vehicle and Spare Parts Preliminary Assessment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Interact with customers and Assess their motor vehicle and spare part needs."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify and differentiate motor vehicle models and genuine Spare Parts specification."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Compare motor vehicles and Spare Parts prices from suppliers."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Initiate a business plan."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Carry out motor vehicle and spareparts quality pre-check"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Motor vehicle and Spare Parts Supplies",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Discuss pricing requirements with Suppliers and buyers."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Discuss legal and operational requirements with Suppliers."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Describe Supplier OEM and equivalent part number."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Maintain sales quality pre-checks on motor vehicles and spare parts."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Motor vehicle and Spare Parts Sales Business Strategy",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Propose a motor vehicle and Spare Parts sales structure"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Plan purchase of Motor vehicles and Spare Parts"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Supervise the operations of Motor vehicle and Spare Parts Sales."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Describe marketing techniques on Motor vehicles and Spare Parts sales. \u2022 Flyers \u2022 Radio Advert \u2022 Promo, etc"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Evaluate and Maintain Motor vehicle and Spare Parts stock and inventory"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Customer Service and After Sales Follow Up",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Communicate with Customer to Guide and Propose motor vehicle/spare parts options."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Describe ways to provide After Sales Service to Customers."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Perform Customer Satisfaction survey and feedback."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Develop related services to customers satisfaction: \u2022 Wheel Alignment \u2022 Wheel balancing \u2022 Tyre changing \u2022 Car Wash, etc"
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Adapt effective quality assurance/control processes"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/003",
+      "title": "ELECTRICAL/ELECTRONIC MEASUREMENTS (AUTO ELECTRICAL)",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Health, Safety and Environment in Automotive Electrical Measurements",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Observe the approved standard of health, safety and environment. ."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Observe safety measures (electrical)."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Review safety practices periodically."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Discuss the dangers associated with working on high voltage components."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Principles and Terminologies in Automotive Electrical Measurement",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Describe the principles of electric generation."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Define the different terms involved in Automotive electrical Measurements."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Interpret electric variables \u2013 voltage, current and resistance."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Define Ohms Law."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Describe characteristics of electrical circuit components and state their application."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Explain the characteristics of parallel and series circuits."
+            },
+            {
+              "pc_code": "2.7",
+              "description": "Differentiate between DC and AC current."
+            },
+            {
+              "pc_code": "2.8",
+              "description": "Describe basic magnetism terms."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Electrical Schematics and Symbols.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Interpret wiring diagrams and symbols (schematics)."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify colour codes and wire gauges."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Tools and Equipment in Automotive Electrical/Electronics Measurement",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify and select appropriate tools and equipment for electrical/electronics measurements."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Test tools and equipment for defects and accuracy before carrying out measurements."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Ensure periodic calibration of electrical/electronics measurement tools and equipment."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Store electrical/electronics tools in line with manufacturer\u201fs specification and other learning requirement."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Automotive Electrical/Electronics Measurement Procedure and Practice.",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Describe procedures for faults tracing in electrical/electronics circuits."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Demonstrate appropriately, the procedures for carrying out measurements using relevant test equipment."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Carryout electrical measurement in a motor vehicle according to specification."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Apply procedures for locating faults."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Compile and analyze data from e lectrical/electronics Measurement on a motor vehicle."
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Rectify electrical faults using appropriate tools and equipment."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Multiplexing and Networking in Motor vehicles",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Explain the principles of multiplexing and networking in motor vehicles."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Discuss the benefits of multiplexing and networking in motor vehicle."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Discuss the challenges associated with multiplexing and networking in motor vehicle."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Identify various types of multiplexing and networking e.g. CAN, BUS, MOST, etc"
+            },
+            {
+              "pc_code": "6.5",
+              "description": "Use proper diagnostic methods in multiplexing and network troubleshooting"
+            },
+            {
+              "pc_code": "6.6",
+              "description": "Discuss the operations of sensors and actuators"
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Motor vehicle Instrument Cluster",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Demonstrate how to use cluster in checking fluid levels."
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Demonstrate how to use cluster in checking charging system."
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Demonstrate how to use cluster in monitoring ambient and cooling system temperature."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/004",
+      "title": "TYRE AND WHEEL CARE",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Health, safety and environment in tyres and wheels.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Supervise and use the correct personal protective equipment (PPE) when carrying out tyre repairs."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Develop safety routine activities in the tyre shop."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Design accident free workshop plan/layout."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Supervise and work in accordance with approved safety acts in tyre and wheel service and repairs."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Wheel Balancing",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Demonstrate the use of wheel balancing tools and equipment, e.g. \u2022 caliper \u2022 key valve \u2022 weight hammer \u2022 lever \u2022 weight (adhesive and lead), etc"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Monitor the pre-inspection process in wheel balancing"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Certify post balancing checks on wheels."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Wheel Alignment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Monitor the pre-inspection procedures in alignment operations"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Demonstrate competence in wear and damage detection on: \u2022 Tyres \u2022 ball joints \u2022 bearings \u2022 track arm \u2022 track rod \u2022 coil spring, etc"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Demonstrate competence in pre alignment checks on: \u2022 two-wheel drive \u2022 four-wheel drive"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Supervise wheel alignment operations on: \u2022 two-wheel drive \u2022 four-wheel drive."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Demonstrate competence in post alignment checks on : \u2022 two-wheel drive \u2022 four-wheel drive"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Vulcanizing Operation",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Select rims based on construction types: \u2022 Drop center, \u2022 Semi drop center, \u2022 Alloyed/metal rims, etc."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Select rims for light and heavy duty motor vehicles based on rim size. e.g., 13, 14, 15 rims, etc."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Supervise and inspect the maintenance of tyres/rims."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Demonstrate competence in the identification/selection of vulcanizing tools and equipment that conforms to current practice."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Demonstrate competence to supervise the vulcanizing processes: \u2022 Dismounting \u2022 Rim and tyre separation \u2022 Patching (cold, quick, vulcanizing) for tube and tubeless tyres \u2022 Mounting, etc"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Supervise tyre replacement and rotation in accordance to manufacturer\u201fs specification."
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Demonstrate competence on tyre pressure."
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Ensure timely job completion."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Maintenance of Tyre and Wheel",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Initiate, develop and monitor routine maintenance for tools and equipment before carrying out tyre and wheel operation."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Demonstrate competence in the identification of: \u2022 worn out tools and equipment \u2022 damaged tools and equipment."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Refer identified problems associated with tools and equipment which needs repair to authorized service personnel."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Demonstrate competence in the selection of tyres based on construction: \u2022 tyre thread \u2022 tyre liner \u2022 tyre wall \u2022 tyre bead \u2022 tyre pressure, etc."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/005",
+      "title": "COMPUTERIZED DIAGNOSTICS",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Health, Safety and environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Comply with organisational health, safety and security policies and procedures."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Ensure the safe usage of tools and equipment."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Utilize available resources to ensure a healthy, safe and secure environment."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Review existing health, safety, and security practices in the work environment periodically."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Tools and Equipment Used For Computerized Diagnosis",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Demonstrate the use of the following diagnostic tools: \u2022 Digital multimeter, \u2022 On-Board diagnostics, \u2022 Digital Stroboscope, \u2022 Gas Analysers, \u2022 Key programmer \u2022 OEM and generic diagnostic equipment, etc."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Store all diagnostic tools and equipment in line with workplace procedures."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Operational Principles of computerized diagnosis",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Demonstrate knowledge of various automobile components related to the mechanical and electronic units."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Follow standard operating procedures to input and retrieve data through: \u2022 diagnostic displays \u2022 visual inspections \u2022 test drives \u2022 motor vehicle/equipment manufacturer specifications."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Obtain sufficient information from customer/ service advisor to make an assessment towards the given task."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Store diagnostic tools and equipment safely according to manufacturer specification."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Update Diagnostic software and equipment as at when due."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Carrying out Computerized diagnosis",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify and a fault codes and code reading through: \u2022 Diagnostic link connector \u2022 Fault code reading \u2022 Retrieval of preset code stored in the motor vehicle memory(freeze frame) \u2022 Manufacturer\u201fs fault code"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Perform diagnosis on Supplementary Restraint Systems (SRS) and Anti-lock Braking System (ABS)"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Perform diagnosis on transmission systems (manual and automatic motor vehicle)"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Perform diagnosis on Air-Conditioning systems"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Perform diagnosis on Electronic control units."
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Perform diagnosis on energy recuperation systems, if applicable (e.g. in electric, gas and hybrid motor vehicles)."
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Perform diagnosis on Power-generating systems (including charging systems especially for electrical and hybrid motor vehicles)."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Final checks of diagnosed components",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Check that all components are in conformity with manufacturer\u201fs specification: \u2022 Moving parts \u2022 Circuits (open/short) \u2022 Lightening \u2022 Noisy components \u2022 Sensor heated elements, etc."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Repair and replacement activities",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Carryout repairs on all identified defective components in line with Manufacturer\u201fs specifications."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Replace all worn-out/damage components in line with manufacturer\u201fs specifications."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Test all repaired components for functionality."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Test all replaced components for functionality."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/006",
+      "title": "PETROL ENGINE INJECTION SERVICE AND MAINTENANCE",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Petrol Engine Injection System Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify petrol engine injection components and their functions."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Discuss petrol engine injection system operations."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Discuss the various types of fuel injection system (electronically controlled and mechanically controlled)."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Use Of Diagnostic Tools and Equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Select and apply appropriate diagnostic tools, materials and equipment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Operate motor vehicle diagnostic tools and equipment according to specification"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Update diagnostic tools/ equipment as at when due and in line with manufacturer\u201fs specification."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Store diagnostic tools and equipment safely and in line with manufacturer\u201fs specification."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Safe working practices in petrol engine injection system diagnosis",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Demonstrate safe handling of the diagnostic tools and equipment."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Work in a way which minimizes the risk of damage to other motor vehicle system and components"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Observe safety at all times, complying with health safety and other relevant regulations and guidelines."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Petrol Engine Injection Services and Maintenance",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Select and use appropriate diagnostic techniques and tools to locate faults."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Troubleshoot to establish the most likely cause(s) of the faults."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Rectify the identified faults using appropriate methods and techniques."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Demonstrate procedures for checking, servicing and maintenance of injection components."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Apply procedures for interpreting electrical wiring diagrams."
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Store diagnostic tools and equipment safely and in line with manufacturer\u201fs specification."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/007",
+      "title": "DIESEL ENGINE SERVICE AND MAINTENANCE",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Safety, Health and Environmental regulations at workplace.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Discuss health and safety precautions to be applied during the overhaul procedure."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Analyse the hazards associated with carrying out overhaul activities such as: \u2022 lifting and handling equipment, \u2022 handling oils, greases, \u2022 release of stored pressure/force, \u2022 misuse of tools, used of damaged or badly maintained tools and equipment, \u2022 not following laid-down maintenance procedures."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Determine the organisational procedure to be adopted for the safe disposal of waste of all types."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Determine the health and safety legislation and workplace procedures relevant to motor vehicle and engine maintenance activities."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Principles of operation of a diesel engine.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify different types of engines \u2022 Vee \u2022 Straight \u2022 Flat"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Differentiate between spark ignition and compression ignition engines."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Differentiate between two-stroke and four-stroke cycle engines."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Enumerate merits and demerits of diesel over petrol engine."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Discuss the importance of turbo charging in a diesel engine"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Diesel engine service and maintenance.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Explain the procedures involved in the dismantling and assembling of various types of diesel engines."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Discuss the procedure for obtaining replacement parts, materials and other consumables necessary for the diesel engine overhaul."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Determine the methods of checking that replacement components are fit for use."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Identify defects and wear characteristics and the need to replace `lifted' items (such as seals, belts and gaskets)."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Discuss the use of lifting and handling equipment during overhauling activities."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Determine the problems associated with diesel engine overhauling activities and how they can be overcome."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Injector pump and nozzles servicing.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Carry out injector pump calibration and phasing."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain the sequence of operation of fuel injection system in diesel engine."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Check fuel injector pump timing according to manufacturer\u201fs specification."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Discuss bleeding process during engine routine servicing."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Basic engine servicing, repairs and maintenance.",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Examine to ensure the following components conform to manufacturers specifications prior to use: \u2022 Fuel pump \u2022 Heater plugs \u2022 Radiator \u2022 Oil filters \u2022 Engine oil."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Select and use appropriate tools/equipment while servicing a diesel engine."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Demonstrate the ability to dismantle engine and assess parts for re-use and/or replacement."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Maintenance records keeping in workplace.",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Initiate the generation of technical documentation and/or reports following completion of the engine repair activities."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Initiate the report of any problems or issues relating to the motor vehicle's condition or conformity to the relevant personnel."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Update and ensure that maintenance records are accurate, complete and passed to the relevant personnel."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Investigate any anticipated delays in completion and report to the relevant personnel"
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Operational checks and maintenance of tools and equipment.",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Describe means of maintaining and storing tools and equipment during and after use."
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Discuss the demerits of misusing tools and equipment"
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Demonstrate the use of torque wrenches and other measuring equipment such as: \u2022 micrometers, \u2022 vernier caliphers, \u2022 Filler gauges \u2022 Expansion indicators and other measuring devices in carrying out diesel engine overhauling according to manufacturers\u201f specification."
+            },
+            {
+              "pc_code": "7.4",
+              "description": "Ensure that tools and equipment are safe and in usable condition and are configured correctly for the intended purpose."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/008",
+      "title": "HYBRID MOTOR VEHICLE MAINTENANCE",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Hybrid motor vehicle systems, Components and operation",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify Hybrid motor vehicle engine types (Diesel or Petrol/gas)"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe the types of Hybrid motor vehicles (fully hybrid, mild hybrid, plug-in hybrid)"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify components that make up a hybrid system (batteries, motor, cabling, control unit, circuit protector, etc)"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Describe the construction and function of battery modules (types, capacities, housings, materials, connections, charging process)"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Describe the construction and function of hybrid motors (types, connection, power rating, etc)"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Explain the construction and function of associated hybrid components (cabling, circuit protectors, control unit, etc)"
+            },
+            {
+              "pc_code": "1.7",
+              "description": "Enumerate merits and demerits of hybrid motor vehicles (environmental friendly, fuel efficiency, regenerative braking system, built from light materials, etc; and less power output, expensive, high maintenance cost, presence of high voltage in batteries, cannot be used for heavy duty motor vehicles, etc respectively)."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Health, Safety and Environment in hybrid motor vehicle maintenance",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "State safety precautions to be taken before carrying out routine maintenance (overall, gloves, protective footwear, etc)"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "State safety precautions to be carried out before carrying out any repair procedures on hybrid motor vehicles"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify high voltage cabling and associated components"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Describe the precautions required when working with hybrid components (awareness of high voltage component, etc)"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Describe the safe procedures for towing hybrid motor vehicles (adherence to manufacturer\u201fs specifications)."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Hybrid motor vehicle special tools and equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Select appropriate tools and equipment to carry out hybrid motor vehicle repairs and maintenance (hand tools, code readers,, specialist tools, electrical meters, etc)"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Ensure that equipment has been calibrated to meet manufacturers requirements (multimeter, torque wrenches, etc)"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Identify additional tools and equipment required to carry out work on hybrid motor vehicles"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Use specified tools and equipment in the correct way"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Store tools and equipment in accordance with manufacturers specification"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Carry out Maintenance and repairs on hybrid motor vehicles",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify the possibility of the hybrid system affecting repairs on other motor vehicle systems"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Describe the procedures required to ensure safety of the hybrid system before carrying out repair activities"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe the precautions taken prior to removing and replacing high voltage components"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Describe appropriate methods to re-instate motor vehicles after repairs affecting hybrid systems"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Identify additional tools and equipment required to carry out work on hybrid motor vehicles"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Describe how to connect an additional 12volts power source to a hybrid motor vehicle"
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Demonstrate the correct procedures to disconnect and reconnect a high voltage battery pack"
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Demonstrate the correct procedures to remove and refit a hybrid system component"
+            },
+            {
+              "pc_code": "4.9",
+              "description": "Demonstrate appropriate procedures to confirm repairs are successfully carried out."
+            },
+            {
+              "pc_code": "4.10",
+              "description": "Demonstrate the correct methods to reset motor vehicle systems post-repair e.g. clear fault codes (using scan tools, specialist equipment, etc)"
+            },
+            {
+              "pc_code": "4.11",
+              "description": "Carryout all hybrid maintenance activities in a manner that reduces risks to both motor vehicles, personnel and the environment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L5/009",
+      "title": "ELECTRIC MOTOR VEHICLE MAINTENANCE",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Electric motor vehicle systems, Components and operations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Discuss (briefly) the history of Electric Motor vehicles (EV)"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Describe the types of electric motor vehicles (plug-in electric, Hybrid electric motor vehicle (HEV), etc)"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Enumerate application of the concept of electric motor vehicles in other areas (land, sea & air)"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify electric motor vehicle major components (controller, motor, charger, battery, converter, etc)"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "State the functions and principles of operation of major components of electric motor vehicles"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Enumerate merits and demerits of electric motor vehicles (reduces dependence on oil and gasoline, pollutants and noise free, recyclable batteries, etc; and high price, high recharge time, silence may be fatal, etc respectively)."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Health, Safety and Environment in electric motor vehicle maintenance",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Use suitable Personal Protective Equipment (PPE) throughout all motor vehicle inspection activities (overalls, gloves, protective footwear, etc)"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Demonstrate and work in a way which minimizes the risk of damage to the motor vehicle and its systems, other people and the environment"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "State safety precautions to be taken before and after carrying out routine maintenance"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "State safety precautions to be observed before carrying out any repair procedures on electric motor vehicles"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Describe the precautions required when working with electric components (awareness of high voltage components, etc)"
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Describe the safety procedures for towing electric motor vehicles (adherence to manufacturer\u201fs specifications)."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Electric motor vehicle special tools and equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Select appropriate tools and equipment to carry out electric motor vehicle repairs and maintenance (hand tools, code readers, specialist tools, multimeters, etc)"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Demonstrate that equipment has been calibrated to meet manufacturer\u201fs requirements (multimeter, torque wrenches, etc)"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Identify additional tools and equipment required to carry out work on electric motor vehicles"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Use correct tools and equipment in the correct way"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Store tools and equipment in accordance with manufacturers specification"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Carry out Maintenance and repairs activities on electric motor vehicles",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Explain the correct procedures required when removing and replacing electric motor vehicle components"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain how to disconnect high voltage supplies correctly e.g. batteries, capacitors"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Identify the possibility of the electric system affecting repairs on other motor vehicle systems"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Describe the procedures required to ensure safety of the electric system before carrying out repair activities"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Describe the precautions taken prior to removing and replacing high voltage components"
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Describe appropriate methods to synchronize and adapt replaced components after replacement"
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Identify specialized tools and equipment required to carry out repairs and maintenance on electric motor vehicles"
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Describe the correct procedure of recharging electric motor vehicle"
+            },
+            {
+              "pc_code": "4.9",
+              "description": "Demonstrate the correct procedures to disconnect and reconnect a high voltage battery pack"
+            },
+            {
+              "pc_code": "4.10",
+              "description": "Demonstrate appropriate procedures to confirm that repairs are successfully carried out (repair checklist, test running, post repair diagnosis, etc)"
+            },
+            {
+              "pc_code": "4.11",
+              "description": "Carry out all electric maintenance activities in a manner that reduces risks to both motor vehicles, personnel and the environment."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Introduction to Hybrid Electric motor vehicle",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Discuss (briefly) the history of hybrid Electric Motor vehicle (HEV)"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Describe the various types of HEV \u2022 Plug-in HEV \u2022 Solar HEV, etc"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Identify HEV major components"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "State the functions and principles of operations of major components of HEV \u2022 Battery \u2022 Control unit, \u2022 Cabling, \u2022 Converters, \u2022 Circuit protector, etc."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "State basic HEV safety procedures"
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Describe the basic HEV safety procedures and precautions"
+            },
+            {
+              "pc_code": "5.7",
+              "description": "Enumerate merits and demerits of HEV"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

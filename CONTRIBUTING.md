@@ -73,6 +73,7 @@ These NOS have already been converted to JSON. Pick a trade **not** listed here 
 | Blacksmithing | ✅ | ✅ | ✅ | | |
 | Carpentry and Joinery | ✅ | ✅ | ✅ | | |
 | Cereal Crop Production | ✅ | ✅ | | | |
+| Automotive Mechatronics | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Child Care Development | | ✅ | | | |
 | Construction Equipment | ✅ | ✅ | | | |
 | Cosmetology and Beauty Therapy | ✅ | ✅ | ✅ | | |

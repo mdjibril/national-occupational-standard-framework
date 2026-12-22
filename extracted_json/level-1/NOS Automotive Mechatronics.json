@@ -1,0 +1,684 @@
+{
+  "trade_name": "NOS Automotive Mechatronics",
+  "level": 1,
+  "units": [
+    {
+      "code": "NADDC/AM/L1/001",
+      "title": "AUTOMOTIVE SERVICE TOOLS AND EQUIPMENT",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Common Automotive service hand and power tools",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify basic tools and equipment in the automotive workshop"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Carryout operation using hand and power tools in accordance with safe working practices to achieve the work outcome."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Use and maintain; \u2022 Hand tools \u2022 Ancillary equipment \u2022 Safety aids."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Demonstrate work skills to select correct materials and fabrication for project"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Demonstrate work skills to measure, mark out, file, fit, tap, thread, cut, drill, finish, position and secure work piece and tools."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Common Automotive service workshop equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Carry out pre-start preparation inspections on power tools and equipment in accordance with approved procedures"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Store and secure workshop tools and equipment in line with workplace procedures"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Maintenance and servicing of workplace tools and equipment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify damaged and worn out tools and equipment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Service, adjust and or maintain tools and equipment as specified by manufacturer\u201fs/ and or workshop within the scope of responsibility."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Identify problems associated with power tools and equipment which need to be referred to authorized personnel."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Carry out checks in accordance with manufacturer\u201fs/operators guidance, legislation and official guidance and organizational requirements."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Workshop Tools And Equipment Storage",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Explain different techniques used in automotive workshop tools and equipment storage."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain different store documentation procedures in an automotive workshop."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Carryout routine maintenance of automotive service tools and equipment in line with workplace procedures."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Store and secure workshop tools and equipment in line with workplace procedures."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Dispose waste generated as a result of tool/equipment usage in accordance with workplace procedures."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L1/002",
+      "title": "HEALTH, SAFETY AND ENVIRONMENT (HSE) IN AUTOMOTIVE INDUSTRY",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Personal health and hygiene",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Wear clean, smart and appropriate personal protective equipment (wears)."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Work safely at all times, complying with health, safety and environmental regulations and guidelines."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Get cuts, grazes and wounds treated by the appropriate personnel."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Report any form of illness promptly to the appropriate personnel."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Maintain personal health and hygiene",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "State own responsibility in the health and safety Act as it relates to own occupation."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "State general rules on hygiene that must be followed."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "State correct personal protection equipment (such as Head Protection, Foot Protection, Hand and body protection) and regulatory protection."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "State the importance of maintaining good personal hygiene."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Describe how to deal with cuts, grazes and wounds and why it is important to do so."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Assist in the maintenance of a hygienic, safe and secure workplace",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "State the importance of working in a healthy, safe and hygienic workplace."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Report any accidents or near misses quickly and accurately to the proper personnel."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Follow health, hygiene and safety procedure at work."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Practice emergency procedures during work."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Follow organizational security procedures and measures."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Ensure the disposal of waste and pollution control with organic and inorganic waste disposal methods."
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Follow noise control and protection methods."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Prevention of hazards in the work place",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify any potential hazards/hazards and deal with these correctly."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Explain where information about health, safety and environment in the workplace can be obtained."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Describe the types of hazard in the workplace that may occur and how to deal with them."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Explain hazards that can be dealt with personally and those that should be reported to the appropriate personnel."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Explain how to warn other people about potential hazards/hazards and why this is important."
+            },
+            {
+              "pc_code": "4.6",
+              "description": "Explain why accidents and near-accidents should be reported and to whom."
+            },
+            {
+              "pc_code": "4.7",
+              "description": "Describe the types of emergencies that may happen in the workplace and how to deal with it."
+            },
+            {
+              "pc_code": "4.8",
+              "description": "Explain where to find the first-aid equipment and who the registered first responder is in the work place"
+            },
+            {
+              "pc_code": "4.9",
+              "description": "Explain safe lifting and handling techniques that should be followed."
+            },
+            {
+              "pc_code": "4.10",
+              "description": "Explain other ways of working safely that are relevant to own position and why they are important."
+            },
+            {
+              "pc_code": "4.11",
+              "description": "Describe organizational emergency procedures, in particular fire, and how these should be followed."
+            },
+            {
+              "pc_code": "4.12",
+              "description": "State the possible causes of fire and how to minimize the possibility of fire in the workplace."
+            },
+            {
+              "pc_code": "4.13",
+              "description": "State where to find the alarms and how to set them off."
+            },
+            {
+              "pc_code": "4.14",
+              "description": "State the importance of following the fire safety laws and why it should never be approached unless it is safe to do so."
+            },
+            {
+              "pc_code": "4.15",
+              "description": "Describe the organizational security procedures and why these are important."
+            },
+            {
+              "pc_code": "4.16",
+              "description": "Explain the importance of reporting all incidents to the appropriate personnel."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L1/003",
+      "title": "COMMUNICATION PROCESS IN AN AUTOMOTIVE ENVIRONMENT",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Non-complex communication system in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use a simple verbal means to pass on necessary information."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Use non-verbal means to pass on necessary information e.g. body language."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify and explain symbols and signs appropriately."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Information source identification in a work environment.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify the source of information in an organisation and work environment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Relate appropriately with the source of information."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use the various information flow systems in a work environment."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use information sources to address challenges in a work environment."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Communicate findings in accordance to procedure in a work environment."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Use of communication methods in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the various methods of communication in the work environment."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use effectively, the various methods of communication in a work environment and communicate effectively to the right personnel."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Observe information effectively using symbols, signs and codes."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Observe instructions in line with ethics of the work environment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L1/004",
+      "title": "TEAM WORK",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Positive working relationship with colleagues",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify the need for developing positive relationship with colleagues."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Recognize the importance of relating with other people in a way that makes them feel valued and respected."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Assist team members when required."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Report to the appropriate personnel when request/requesting for assistance fall outside area of responsibility."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate information to colleagues about own work that might affect others."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Take Responsibilities within the team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize own role and responsibilities within the team."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Perform individual tasks in line with the team rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Participate effectively in teamwork."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Compliance with organisational policies",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Work In line with organizational standard and structure."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use organizational code of practice."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Explain organizational code of conduct."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L1/005",
+      "title": "BASIC COMPUTER SKILLS IN AUTOMOTIVE INDUSTRY",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Computer Classification and operation",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify computers according to usage, type and size."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Differentiate between analogue, digital and hybrid computers."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify and describe the various types of micro-computers."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Carryout a given assignment using the computer."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Use of computers in modern automobile workshops.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Explain the roles of computer in modern motor vehicles."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Explain the various applications of computer in automobile workshop."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify the characteristics and benefits of computer in automotive workshop."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Computer Hardware and Software Elements",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify and explain the functions of various hardware and software components of the computer."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Differentiate between operating system and application software."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Select application software for a particular operation."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Basic computer Operation",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Operate the keyboard using function keys, alphanumeric keys, numeric keys and control keys."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Carryout typing exercise on the computer."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L1/006",
+      "title": "MOTOR VEHICLE TYRES AND WHEELS",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Wheels/tyre classification and characteristics",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Explain various tyre classification and their characteristics."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Explain and use wheel/tyre data according to manufacturer\u201fs specifications."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Tools/equipment for wheels/tyre repairs and replacement",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify and select tools and equipment used in wheels/tyre repairs."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Carry out all inspection, repair and replacement activities using suitable tools and equipment."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Ensure that all tyre/wheel tools and equipment are safe prior to use."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Inspect, repair and replace motor vehicle tyres and wheels faults identified to the relevant personnel promptly.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Use suitable personal protective equipment and motor vehicle coverings throughout all tyres and wheels inspection, repair and replacement activities."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use suitable sources of technical information to support your inspection, repair and replacement of tyres and wheels"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Operate in a way which minimises the risk of damage to the motor vehicle and its systems."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Perform all inspection, repair and replacement activities following: \u2022 manufacturer\u201fs instructions \u2022 your workplace procedure \u2022 health, safety and environment requirements."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Carry out all inspection, repair and replacement activities using \u2022 the correct inspection technique \u2022 the correct type and size of component \u2022 suitable tools and equipment"
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Dispose of removed components safely to meet legal and your workplace requirements."
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Ensure that replaced and refitted tyres and valves are correctly fitted."
+            },
+            {
+              "pc_code": "3.8",
+              "description": "Report any anticipated delays in completion and any additional"
+            },
+            {
+              "pc_code": "3.9",
+              "description": "Carryout wheel balancing operations."
+            },
+            {
+              "pc_code": "3.10",
+              "description": "Carry out appropriate repairs according to manufacturers\u201f specification on wheels with tyre pressure sensor."
+            },
+            {
+              "pc_code": "3.11",
+              "description": "Select replacement tyres in accordance with manufacturer\u201fs specifications."
+            },
+            {
+              "pc_code": "3.12",
+              "description": "Interpret and use wheel data according to manufacturer\u201fs specifications."
+            },
+            {
+              "pc_code": "3.13",
+              "description": "Store tyres and wheels in line with workplace procedures."
+            },
+            {
+              "pc_code": "3.14",
+              "description": "Carryout tyre replacement in accordance with motor vehicle manufacturer\u201fs specification."
+            },
+            {
+              "pc_code": "3.15",
+              "description": "Complete all activities within the agreed timescale."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "NADDC/AM/L1/007",
+      "title": "PERIODIC MAINTENANCE SERVICE",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Types and application of filters",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "List and identify the various types of filters and their components."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify different filters and the filtrations system (paper filters, fabric, cyclone, wire-mesh filters etc)."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify the application of pre-filtration and filtration systems."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify and apply correct specifications and tolerances for the motor vehicle when making assessments of system and component performance."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Work in a way which minimises the risk of damage to the motor vehicle filtration and its systems and the surrounding area"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Procedures for conducting a lubrication service",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Use manufacturer\u201fs routine maintenance checklist accurately"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Use suitable personal protective equipment and motor vehicle coverings throughout all motor vehicle maintenance activities."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify and ensure motor vehicle's systems and components complies with the following; \u2022 The manufacturer\u201fs approved examination methods \u2022 Workplace procedures \u2022 Health, Safety and environment requirements."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use only the correct specifications and tolerances for the motor vehicle when making assessments of system and component performance"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Demonstrate procedure for servicing an engine",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Use suitable personal protective equipment and motor vehicle coverings throughout all maintenance activities"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use suitable sources of technical information to support all motor vehicle maintenance"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Measure the motor vehicle's systems and components following: \u2022 The manufacturer\u201fs approved examination methods \u2022 Workplace procedures \u2022 Health, Safety Environment requirements"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Identify accurately any motor vehicle system and component problems that falls outside the specified maintenance schedule."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Dismantle and assemble components in a way which minimises the risk of damage to the motor vehicle and its systems."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Use suitable and accurate testing methods to evaluate the performance of all replaced and adjusted components/systems."
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Promptly communicate any problems or issues relating to the motor vehicle's condition or conformity to the relevant personnel."
+            },
+            {
+              "pc_code": "3.8",
+              "description": "Ensure that maintenance records are accurate, complete and passed to the relevant personnel promptly in the format required."
+            },
+            {
+              "pc_code": "3.9",
+              "description": "Identify and use appropriate diagnostic tools and equipment for routine motor vehicle maintenance."
+            },
+            {
+              "pc_code": "3.10",
+              "description": "Communicate any anticipated delays in completion to the relevant personnel."
+            },
+            {
+              "pc_code": "3.11",
+              "description": "Perform all motor vehicle maintenance activities within the agreed timescale."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
