@@ -1,0 +1,1138 @@
+{
+  "trade_name": "NOS Tomato Processing",
+  "level": 4,
+  "units": [
+    {
+      "code": "AGP/TOP/001/L4",
+      "title": "Health and Safety in Tomato Processing Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Maintain safe working environment in tomato processing facilities.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Observe safe work practices along the tomato value chain."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Follow safety signs and symbols in Tomato Processing facilities."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Supervise safe work practices and instructions in tomato processing facilities."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Verify tasks are in accordance with health and safety practices."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Supervise the uses of safety standards in Tomato processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Assess work environment for hazards in tomato processing facilities."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Enforce standard operations in tomato processing facilities."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Supervise the use safety tools and materials in tomato processing facilities."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Supervise use of personal Protective equipment (PPE) in tomato processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Check the types and quality of PPEs."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Select appropriate PPE."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Supervise the use of PPE for a given task."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Maintain PPE before and after use."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Respond promptly to accidents/injury in tomato processing",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Locate first aid facility."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Use basic dressing materials."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Respond to instructions given by the Supervisor"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Report accident or injury to the appropriate supervisor."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Organize safe work habit and clean work environment in tomato processing.",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Use safe access and exit routes in the work environment."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Ensure appropriate working tools, materials and equipment."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Supervised use tools and equipment safely"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Confirm all tools, equipment and unused materials for appropriate return to storage."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Supervise general housekeeping of work environment."
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Organize appropriately wastes dispose to designated waste facilities."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Maintain safe lifting, loading/offloading and stacking of materials in Tomato processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Verify the selects safe lifting and stacking techniques."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Supervise safe lifting task in loading and offloading of materials without mechanical assistance."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Confirm safe lifting and loading techniques with mechanical assistance."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Supervise stack materials correctly."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/002/L4",
+      "title": "Effective Communication in Tomato Processing Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Supervise the use of a non-complex communication system in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Supervise use of correct verbal means to pass on necessary information"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Supervise use of non-verbal means to convey necessary information e.g. body language, signs"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Supervise symbols and signs are interpret appropriately"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Supervise speaking in a respectful manner"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Ensure reliable information used in work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Verify the source of information in the working environment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Maintain effectively with the source of information."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Supervise the use the different information flow systems in the working environment."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Access information to avoid challenges in the work situation."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Analyse findings appropriately in accordance with laid down procedures in the work environment i.e. Cards, Flip Chart."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Supervise the uses gadget like ICT for communication"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Supervise various means of communication in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Verify communication equipment are in the work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Supervise the use of various communication equipment in a work environment effectively"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Confirm effective dissemination of information to the right Personnel"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Give instruction in line with ethics of the work environment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/003/L4",
+      "title": "Teamwork",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Ensure good working relationship with co-workers",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Supervise team members"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Analyse the importance of each team member"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Support all the team members contribute in a given task"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Supervise responsibility within the team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Supervise roles of each team member."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Supervise tasks in line with the team rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Supervise group task."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Confirm the rule of organization are comply.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Confirm code of conduct is followed in work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Confirm the use organizational code of practice"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Confirm the work is in line with organizational standard."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/004/L4",
+      "title": "Tomato Paste Production",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Plan for Tomato Paste Production",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Prepare production schedule according to demand."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Estimate raw material requirements."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Document equipment availability and readiness."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Assign tasks to personnel."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate production targets clearly."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Inspect Raw Tomatoes for production.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Sample tomato according to Quality Control (QC) procedures."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Assess physical quality parameters."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Analyze the result of quality check."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Reject non-conforming materials"
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Records result of inspection and actions taken."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Supervise Washing, Sorting, and Blanching",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Monitor washing procedures for hygiene."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Sort to remove defective tomatoes."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Control blanching temperature and time."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Verify equipment sanitation."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Dispose waste safely."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Control Pulping and Concentration Process",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Operate pulping machines safely."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Supervise removal seeds and skins efficiently."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Monitor evaporation temperature and pressure."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Control paste concentration (Brix level)."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Maintain energy efficiency."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Conduct Quality Control on Tomato Paste",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Evaluate paste consistency and colour."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Measure brix."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Measure pH levels."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Eliminate microbial risks."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Monitor additives to be within standard limits."
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Compare test results with industry standards and regulation."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Supervise Packaging and Storage",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Inspect packaging materials for quality."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Control filling temperature and weight."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Check sealing integrity."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Use labels that meet regulatory requirements."
+            },
+            {
+              "pc_code": "6.5",
+              "description": "Maintain hygienic storage conditions."
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Maintain Production Records",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Complete batch production records"
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Document quality control (QC) results."
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Update equipment maintenance logs."
+            },
+            {
+              "pc_code": "7.4",
+              "description": "Submit report to management."
+            }
+          ]
+        },
+        {
+          "lo_num": "8",
+          "description": "Make Production Decisions and Solve Problems",
+          "performance_criteria": [
+            {
+              "pc_code": "8.1",
+              "description": "Identify process deviations early."
+            },
+            {
+              "pc_code": "8.2",
+              "description": "Implement corrective actions where necessary."
+            },
+            {
+              "pc_code": "8.3",
+              "description": "Suggest production efficiency and improvements."
+            },
+            {
+              "pc_code": "8.4",
+              "description": "Report equipment faults promptly."
+            },
+            {
+              "pc_code": "8.5",
+              "description": "Mentor team members."
+            }
+          ]
+        },
+        {
+          "lo_num": "9",
+          "description": "Apply Food Safety and Regulatory Standards",
+          "performance_criteria": [
+            {
+              "pc_code": "9.1",
+              "description": "Confirm compliance with HACCP procedures."
+            },
+            {
+              "pc_code": "9.2",
+              "description": "Enforce hygiene rules."
+            },
+            {
+              "pc_code": "9.3",
+              "description": "Minimize food contamination risks."
+            },
+            {
+              "pc_code": "9.4",
+              "description": "Follow occupational safety rules."
+            },
+            {
+              "pc_code": "9.5",
+              "description": "Apply environmental guidelines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/005/L4",
+      "title": "Tomato Mix Production",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Produce tomato mix according to specified requirements.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Follow approved recipe formulation for tomato mix"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Weigh required ingredient using a Standard Operating Procedure (SOP)"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Mix the ingredient accurately"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Tomato mix processing",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Weigh all the required ingredients"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Prepare ingredient (washing, chopping, pre-mix)"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Mix the ingredients according to SOP"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Ensure proper blending and cooking"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Carryout Quality Check",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Check product consistency using refractometer"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Test viscosity using viscometer"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Check taste using tongue."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Package and Label of Tomato Mix",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Package products in approved containers"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Label products accurately"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Confirm packaging is clean and secure"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Carry Out Documentation",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Record production date, batch number and quantity produced"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Record any deviation issues"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Keep records of quality check and test"
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Safety and Hygiene",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Follow GMP and safety guide lines"
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Ensure work area is clean and sanitized"
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Use personnel protective equipment (PPE)."
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Equipment handling",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Operate equipment correctly using manual or SOP"
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Carryout equipment check before use"
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Carryout equipment check after use"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/006/L4",
+      "title": "Production Planning and Resource Management in Tomato Processing",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Plan Production Activities for Tomato Processing Operations",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Interpret production orders, processing targets and customer specification accurately."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Develop a production schedule based on supply of tomatoes, equipment capacity and workforce availability"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Determine appropriate batch sizes for various tomato products (purée, paste, juice, diced tomatoes, dried tomatoes)"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify potential production bottlenecks and adjust schedules to minimise downtime"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Communicate production plans clearly to relevant departments, including procurement, quality control and maintenance"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Manage Resources for Efficient Tomato Processing",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Estimate quantity and quality of tomatoes required, applying FEFO/FIFO principles."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Allocate personnel to workstations based on skills, shift requirements and safety considerations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Confirm availability and proper functioning of processing equipment"
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Plan effective utilisation of utilities (water, energy, steam) to support continuous production."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Coordinate preventive maintenance to reduce equipment breakdowns and optimise productivity."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Monitor production processes and maintain accurate documentation",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Track daily production output against planned targets"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Monitor material usage"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Maintain accurate batch records, shift logs, resource‑use sheets and production reports."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Report deviations, hazards or quality issues promptly to supervisors or the quality assurance team."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/007/L4",
+      "title": "Quality Control for Raw Materials",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Prepare raw materials for quality inspection",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Observe processing standards and specifications."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Prepare sampling plan according to standard operating procedures (SOP)."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Calibrate tools and equipment."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Wear personal protective equipment (PPE) correctly."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Comply with internal and regulatory agency food safety standard e.g NAFDAC"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Conduct physical analysis of raw tomatoes",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Sample tomatoes using standard operating procedure for sampling."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Assess size, weight, colour, firmness, and ripeness."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Identify damages such as bruises, rot, insect infestation, and cracks."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Check Foreign materials."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Remove foreign materials."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Record physical quality analysis report."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Conduct chemical analysis of raw tomatoes",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Measure pH of tomato samples using a pH meter."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Determine total soluble solids (TSS/Brix) using refractometer."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Measure moisture content using standard methods."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Determine the acidity level by titration method."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Compare chemical analysis results with processing standards."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Maintain quality control records",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Record data in approved QC formats."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Document batch numbers and supplier details."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Store records safely for traceability."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Use digital record systems where available."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Interpret results and make quality decisions",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Evaluate physical and chemical results against standards."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Recommend to accept, reject, or re-grade raw materials"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Recommend corrective actions."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Notify the suppliers of quality issues."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Adjust processing where necessary."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Apply food safety and quality standards",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Apply Hazard Analysis and Critical Control Point (HACCP) during inspection."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Control food safety hazards."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Observe hygiene and sanitation procedures."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Follow workplace safety regulations."
+            },
+            {
+              "pc_code": "6.5",
+              "description": "Observe environmental waste disposal guidelines."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/008/L4",
+      "title": "In-Process Quality Control",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Monitor sorting and cleaning of fresh tomato.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Check the quality of sorted and clean Tomato."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Confirm rejects are properly disposed."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Check the quality of water used in cleaning."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Monitor the quality of tomatoes during pre-heating",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Inspect the skin of the tomato for cracks."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Inspect the texture of the tomato."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Monitor the color of the tomatoes"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Monitor the quality of the tomatoes during evaporation/ concentration",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Monitor brix quality using refractometer"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Monitor temperature of the tomatoes"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Check the product for consistency using flow test"
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Monitor the quality of tomatoes during filling and sealing",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Monitor target temperature of the product before filling and sealing"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Check the level or weight of packaged products."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Check container integrity (seal strength, etc)"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Take action based on quality checks.",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Keep record of QC activities"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Advice production supervisor about making corrections"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Take immediate decisions on quality issues."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/009/L4",
+      "title": "Finished Tomato Product-Quality Control and Assurance",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Implement quality control and assurance principles in tomato product manufacturing.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Conduct sensory evaluations of finished tomato products (e.g., taste, texture, color, flavour)."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Perform chemical tests (e.g., pH, Titratable acidity, Salt Content)."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Perform physical tests (e.g., Consistency, Colour, Brix)."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Verify packaging and labelling compliance with regulations and standards."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Apply preservatives and additives where applicable"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Carry out Cleaning In Place (CIP)"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Apply quality control and assurance procedures to ensure finished tomato products meet specifications.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Monitor production processes to ensure adherence to quality standards."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify potential quality hazards and implement controls."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Collaborate with production team to resolve quality issues."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Interpret quality control results against standards"
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Carry out corrective and preventive actions",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Investigate quality deviations and identify root causes."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Implement corrective actions to prevent future occurrences."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Document and communicate quality deviations to relevant stakeholders."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Conduct Microbiological Quality Assessment of finished product.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify common microorganisms associated with tomato spoilage."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Perform total aerobic count"
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Perform Howard Mould Count (HMC)"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Formulate hygienic practices to prevent contamination"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Interpret microbiological results in relation to safety standards"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Implement Quality Control Reports and documentation",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Develop Quality Control Standard Operating Procedures - SOPs"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Maintain Laboratory records"
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Apply traceability procedures"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Apply product recall procedures"
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Prepare quality Assurance reports"
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Prepare sensory evaluation reports"
+            },
+            {
+              "pc_code": "5.7",
+              "description": "Review and update quality procedures as needed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

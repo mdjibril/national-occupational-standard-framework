@@ -1,0 +1,1182 @@
+{
+  "trade_name": "NOS Tomato Processing",
+  "level": 3,
+  "units": [
+    {
+      "code": "AGP/TOP/001/L3",
+      "title": "Health and Safety in Tomato Processing Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Maintain safe workplace in Tomato Processing Facilities.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Demonstrate safe work practices along the tomato value chain."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Recognize safety signs and symbols in Tomato processing facilities."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Establish safe work practices and instructions in tomato processing facilities."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Work in accordance with health and safety practices."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Guide personnel on how to maintain safe workplace"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Maintain safety standards in tomato processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize work environment hazards."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Categorize types of hazards and risks in tomato processing facilities."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use safety tools and materials in Tomato Processing facilities."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Sustain the use of personal Protective equipment (PPE) in tomato processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Recognize the types of PPEs."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Select appropriate PPE for a given task."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Work with appropriate PPE."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Maintain PPE before or after use."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Take care of accidents/injury in tomato processing",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Locate first aid facility."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Use appropriate first aid item."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Carry out treatment"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Report accident/injury to the appropriate Supervisor if necessary"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Maintain safe work habit and clean work environment in tomato processing",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Use safe access and exit routes in the work environment."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Recognize appropriate working tools, materials and equipment."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Use tools and equipment safely"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Coordinate returning all tools, equipment and unused materials for appropriate storage."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Organize general housekeeping of work environment."
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Organize all wastes appropriately to designated waste facilities."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Maintain Safe lifting, loading/offloading and stacking of materials in tomato processing facilities",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Recognize lifting and stacking techniques."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Maintain safe lifting techniques in loading and offloading of materials without mechanical assistance."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Carry out safe lifting and loading techniques with mechanical assistance."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Coordinate materials safely."
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Maintain food safety in tomato processing",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Maintain food safety hazard associated with biological contamination"
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Maintain food safety hazard associated with chemical contamination"
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Maintain food safety hazard associated with physical contamination"
+            },
+            {
+              "pc_code": "7.4",
+              "description": "Handling Tomato Product using hygienic practices"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/002/L3",
+      "title": "Effective Communication in Tomato Processing Environment",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Apply the use of a communication system in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Use a communication system to pass on necessary information"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Coordinate the use of non-verbal means to convey necessary information e.g. body language, signs"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Interpret symbols and signs appropriately on communication system"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Operate communication system"
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Coordinate the use of communication system"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Interpret verbal communication accurately using different emergency alert."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Manage information in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Recognize the source of information in the working environment."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Maintain effectively with the source of information."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Use different information flow systems in the working environment."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Collected information to avoid challenges in a work situation."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Manage findings appropriately in accordance with laid down procedures in the work environment i.e. Cards, Flip Chart."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Communicate using gadget like mobile phones and table phones."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Coordinated the used of various means of communication in a work environment",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Distribute various communication Equipment to team number in the work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Direct effectively the various communication equipment in a work environment"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Pass information effectively to the right Personnel"
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Manage information in line with ethics of the work environment"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/003/L3",
+      "title": "Teamwork",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Manage and develop good working relationship with co-workers",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Manage Team members"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Recognize the importance of each team members"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify the qualities of team players"
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Coordinate responsibility within the team",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Manage roles and responsibilities of team members."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Perform and coordinate tasks in line with the team rules and regulations."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Coordinate task well in a team."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Coordinate the use of rule of organization",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Apply code of conduct in work environment"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Use organizational code of practice"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Enforce the use of organizational standard."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/004/L3",
+      "title": "Dried Tomato Processing",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Prepare Tomatoes using basic tools to ensure they are suitable for drying.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Identify ripeness and defects (visual, touch)"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Select ripe, firm, and unspoiled tomatoes suitable for drying"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Wash tomatoes thoroughly drain to remove dirt and contaminants."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Remove stalks and cut out rotten or damaged sections."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Slice Tomatoes evenly using simple cutting tools to ensure uniform drying."
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Arrange tomato slices neatly on clean trays to prepare for sun‑drying or mechanical drying."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Dry Tomatoes using sun‑drying or basic mechanical drying techniques.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Position drying trays in a clean, safe, and well‑ventilated location for sun‑drying"
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Monitor drying tomatoes regularly to prevent contamination by insects, dust, or moisture."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Arrange tomato slices at intervals to achieve even drying."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Use simple dehydrators."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Use sun‑drying."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Check dryness level (Humidity) to ensure tomatoes have reached safe moisture content for storage."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Carryout Handing and Packaging of Dried Tomatoes",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Clean hands, tools, and work surfaces before packaging dried tomatoes."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Sort dried tomatoes, removing burnt or overly brittle pieces."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Fill dried tomatoes into clean, dry, airtight containers or food‑grade bags."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Seal packages to prevent re‑absorption of moisture"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Label packages with product name and date."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Maintain Quality of Dried and stored Tomatoes",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Store packaged tomatoes in a cool, dry, well‑ventilated area away from pests."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Arrange storage units using First‑In‑First‑Out (FIFO) principles."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Check stored products periodically for moisture, mold, or insect infestation."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Maintain basic records of quantities produced, packaged, and stored."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Dispose contaminated or spoilt products safely."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/005/L3",
+      "title": "Tomato Paste Production",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Prepare tomatoes suitable for paste production.",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Sort tomatoes based on ripeness, colour, firmness, and absence of rot for production."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Remove diseased, damaged, or pest-infested tomatoes."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Wash tomatoes with clean potable water."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Remove stems, dirt, and foreign materials."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Handle prepared tomatoes hygienically."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Produce clean tomato pulp for paste processing.",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Cut tomatoes for processing."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Crush tomatoes for processing"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Blanch tomatoes correctly to soften tissues."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Carry out pulping mechanical or manually."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Separate seeds and skins."
+            },
+            {
+              "pc_code": "2.6",
+              "description": "Check pulp for consistency,"
+            },
+            {
+              "pc_code": "2.7",
+              "description": "Clean equipment before and after use."
+            },
+            {
+              "pc_code": "2.8",
+              "description": "Keep yield records."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Process tomato pulp into paste level.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Sanitize packaging equipment using approved methods."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Control heat level to avoid burning."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Stir pulp continuously for uniform concentration."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Measure additives (salt, preservatives) correctly."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Test paste thickness using standard methods."
+            },
+            {
+              "pc_code": "3.6",
+              "description": "Record cooking time and temperature."
+            },
+            {
+              "pc_code": "3.7",
+              "description": "Transfer pulp into appropriate cooking equipment."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Monitor tomato paste quality requirements.",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Check paste colour, taste, and texture."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Avoid cross-contamination during processing."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Take samples of the paste."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Test samples for conformity."
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Record product quality"
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Package tomato paste for storage.",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Cool the paste to required temperature before packaging."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Package the paste in a sterilized container."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Fill the paste into packaging material hygienically."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Seal the filled containers properly."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Label the packaged product properly."
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Check packaged products for defects."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Store packaged tomato paste safely.",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Keep stored product in a clean, cool, dry and ventilated area."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Arrange packaged products using FIFO method."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Monitor temperature and humidity in finished product store."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Apply pest control measures."
+            },
+            {
+              "pc_code": "6.5",
+              "description": "Dispose Spoiled products promptly."
+            },
+            {
+              "pc_code": "6.6",
+              "description": "Keep finished product record."
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Apply good manufacturing practice (GMP).",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Wear PPE correctly during production."
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Apply hand sanitization procedures."
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Apply equipment sanitization procedures."
+            },
+            {
+              "pc_code": "7.4",
+              "description": "Keep work surface clean before and after use."
+            },
+            {
+              "pc_code": "7.5",
+              "description": "Dispose waste safely."
+            }
+          ]
+        },
+        {
+          "lo_num": "8",
+          "description": "Operate Tomato Paste Equipment Safely",
+          "performance_criteria": [
+            {
+              "pc_code": "8.1",
+              "description": "Inspect equipment before use."
+            },
+            {
+              "pc_code": "8.2",
+              "description": "Operate machines based on manual guide"
+            },
+            {
+              "pc_code": "8.3",
+              "description": "Inspect machines for faults."
+            },
+            {
+              "pc_code": "8.4",
+              "description": "Lubricate equipment where necessary."
+            },
+            {
+              "pc_code": "8.5",
+              "description": "Follow cleaning schedule."
+            },
+            {
+              "pc_code": "8.6",
+              "description": "Document reported faults in equipment’s."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/006/L3",
+      "title": "Tomato Packaging and Storage",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Classify tomato products for packaging",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Classify tomato products (fresh, paste, puree, dried, canned)."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Select suitable packaging method based on product requirement."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Determine packaging types based on market requirements."
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Estimate packaging quantities required for a batch production."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Carryout sorting and grading before packaging."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Manage packaging materials and selection",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Select packaging materials based on product type and storage period."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Evaluate the strength, cleanliness, and suitability of packaging materials"
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Store packaging materials according to safety standards."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Determine packaging materials for production yield."
+            },
+            {
+              "pc_code": "2.5",
+              "description": "Keep inventory of packaging materials and products."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Prepare packaging area and equipment packaging.",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Sanitize packaging equipment using approved methods."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Maintain hygienic packaging environment."
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Calibrate weighing scales and sealing machines."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Organize workflow for efficient packaging."
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Train assistants on hygiene procedures."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Package tomato products correctly",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Fill containers accurately using weighing scale."
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Demonstrate contamination avoidance during filling process."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Arrange products in packages for safe transport."
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Apply batch control during packaging."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Seal packages safely and Correctly",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Operate sealing machines safely."
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Check seal strength and leakage."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Maintain sealing equipment."
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Identify faulty seals and correct them."
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Document sealing problems and corrective actions."
+            }
+          ]
+        },
+        {
+          "lo_num": "6",
+          "description": "Label packaged tomato products",
+          "performance_criteria": [
+            {
+              "pc_code": "6.1",
+              "description": "Check labels for correct information."
+            },
+            {
+              "pc_code": "6.2",
+              "description": "Apply labels correctly and uniformly."
+            },
+            {
+              "pc_code": "6.3",
+              "description": "Verify label accuracy (date, weight, product type, manufacturing date, expiring date)."
+            },
+            {
+              "pc_code": "6.4",
+              "description": "Follow national food labelling standards."
+            },
+            {
+              "pc_code": "6.5",
+              "description": "Record batch numbers and traceability information"
+            }
+          ]
+        },
+        {
+          "lo_num": "7",
+          "description": "Maintain hygiene and food safety during packaging.",
+          "performance_criteria": [
+            {
+              "pc_code": "7.1",
+              "description": "Enforce hygiene rules in packaging area."
+            },
+            {
+              "pc_code": "7.2",
+              "description": "Use protective clothing properly."
+            },
+            {
+              "pc_code": "7.3",
+              "description": "Implement simple Hazard Analysis Critical Control Point (HACCP) practices."
+            },
+            {
+              "pc_code": "7.4",
+              "description": "Dispose waste according to safety rules."
+            },
+            {
+              "pc_code": "7.5",
+              "description": "Monitor workers’ hygiene compliance during packaging."
+            }
+          ]
+        },
+        {
+          "lo_num": "8",
+          "description": "Handle packaging equipment safely",
+          "performance_criteria": [
+            {
+              "pc_code": "8.1",
+              "description": "Operate sealing and weighing machines correctly."
+            },
+            {
+              "pc_code": "8.2",
+              "description": "Carry out basic maintenance of equipment."
+            },
+            {
+              "pc_code": "8.3",
+              "description": "Report faulty tools."
+            },
+            {
+              "pc_code": "8.4",
+              "description": "Train assistants on safe equipment use."
+            },
+            {
+              "pc_code": "8.5",
+              "description": "Follow electrical and mechanical safety rules."
+            }
+          ]
+        },
+        {
+          "lo_num": "9",
+          "description": "Store packaged tomato products",
+          "performance_criteria": [
+            {
+              "pc_code": "9.1",
+              "description": "Arrange products based on first in first out (FIFO) method."
+            },
+            {
+              "pc_code": "9.2",
+              "description": "Maintain suitable temperature and humidity."
+            },
+            {
+              "pc_code": "9.3",
+              "description": "Prevent damage during stacking and transport."
+            },
+            {
+              "pc_code": "9.4",
+              "description": "Monitor storage conditions regularly."
+            },
+            {
+              "pc_code": "9.5",
+              "description": "Keep storage records."
+            }
+          ]
+        },
+        {
+          "lo_num": "10",
+          "description": "Conduct Quality Control Checks",
+          "performance_criteria": [
+            {
+              "pc_code": "10.1",
+              "description": "Inspect packages for leaks or defects."
+            },
+            {
+              "pc_code": "10.2",
+              "description": "Check product weight accuracy."
+            },
+            {
+              "pc_code": "10.3",
+              "description": "Maintain quality control checklist."
+            },
+            {
+              "pc_code": "10.4",
+              "description": "Reject substandard products."
+            },
+            {
+              "pc_code": "10.5",
+              "description": "Report quality issues to supervisor."
+            }
+          ]
+        },
+        {
+          "lo_num": "11",
+          "description": "Keep Packaging Records",
+          "performance_criteria": [
+            {
+              "pc_code": "11.1",
+              "description": "Record daily packaging output."
+            },
+            {
+              "pc_code": "11.2",
+              "description": "Document material usage."
+            },
+            {
+              "pc_code": "11.3",
+              "description": "Prepare simple packaging report."
+            },
+            {
+              "pc_code": "11.4",
+              "description": "Maintain traceability records."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/007/L3",
+      "title": "Quality Control",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Demonstrate Quality Control in Tomato Processing",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Give a talk to explain quality control process"
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Give a talk on Quality Assurance"
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Identify quality parameters of fresh tomatoes"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Identify quality parameters of processed tomato products."
+            },
+            {
+              "pc_code": "1.5",
+              "description": "Give a talk to summarize the importance of quality control in tomato processing"
+            },
+            {
+              "pc_code": "1.6",
+              "description": "Determine quality deterioration in fresh tomatoes."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Determine acceptable physical quality of fresh tomatoes for processing",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Identify size, colour and firmness in fresh tomatoes."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Determine Total Soluble Solids (TSS) in fresh tomato juice."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Carry out visual tomato colour measurement."
+            },
+            {
+              "pc_code": "2.4",
+              "description": "Identify defects in fresh tomatoes."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Carry out good Manufacturing Practices (GMP) in Tomato Processing",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify the components of GMP"
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Perform cleaning and sanitation"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Observe personal hygiene in tomato processing facilities."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Carry out documentation and record keeping"
+            },
+            {
+              "pc_code": "3.5",
+              "description": "Identify the tools and equipment used in GMP."
+            }
+          ]
+        },
+        {
+          "lo_num": "4",
+          "description": "Identify tomato product specifications and standards",
+          "performance_criteria": [
+            {
+              "pc_code": "4.1",
+              "description": "Identify the following tomato product quality parameters: brix, pH and colour"
+            },
+            {
+              "pc_code": "4.2",
+              "description": "Determine specifications of product quality parameters (brix, pH and colour)."
+            },
+            {
+              "pc_code": "4.3",
+              "description": "Identify packaging and labelling specifications"
+            },
+            {
+              "pc_code": "4.4",
+              "description": "Identify the acceptable quality requirements of the product"
+            },
+            {
+              "pc_code": "4.5",
+              "description": "Identify In-house and National Standards like NAFDAC, SON for tomato products."
+            }
+          ]
+        },
+        {
+          "lo_num": "5",
+          "description": "Demonstrate Microbiological Checks in Tomato Processing",
+          "performance_criteria": [
+            {
+              "pc_code": "5.1",
+              "description": "Identify microbiological agents in tomato processing"
+            },
+            {
+              "pc_code": "5.2",
+              "description": "Identify microorganisms responsible for tomato spoilage (bacteria and fungi)."
+            },
+            {
+              "pc_code": "5.3",
+              "description": "Carryout pasteurization and sterilization"
+            },
+            {
+              "pc_code": "5.4",
+              "description": "Apply control measures against microorganisms-pasteurization, Sterilization, Drying"
+            },
+            {
+              "pc_code": "5.5",
+              "description": "Carryout documentation of quality checks and results"
+            },
+            {
+              "pc_code": "5.6",
+              "description": "Apply quarantine before product release process"
+            },
+            {
+              "pc_code": "5.7",
+              "description": "Monitor conditions for storage of products during observation"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "code": "AGP/TOP/008/L3",
+      "title": "Transport of Processed Tomato",
+      "learning_outcomes": [
+        {
+          "lo_num": "1",
+          "description": "Plan Transportation of Tomato products",
+          "performance_criteria": [
+            {
+              "pc_code": "1.1",
+              "description": "Present a talk on means of transporting Tomato products."
+            },
+            {
+              "pc_code": "1.2",
+              "description": "Identify means of transporting Tomato products."
+            },
+            {
+              "pc_code": "1.3",
+              "description": "Use transport means to convey Tomato products"
+            },
+            {
+              "pc_code": "1.4",
+              "description": "Load tomato products appropriately."
+            }
+          ]
+        },
+        {
+          "lo_num": "2",
+          "description": "Carryout vehicle inspection",
+          "performance_criteria": [
+            {
+              "pc_code": "2.1",
+              "description": "Demonstrate vehicle inspection."
+            },
+            {
+              "pc_code": "2.2",
+              "description": "Identify the conditions of the vehicles."
+            },
+            {
+              "pc_code": "2.3",
+              "description": "Assist in vehicle inspection."
+            }
+          ]
+        },
+        {
+          "lo_num": "3",
+          "description": "Describe marketing of Tomato products",
+          "performance_criteria": [
+            {
+              "pc_code": "3.1",
+              "description": "Identify market for tomato products."
+            },
+            {
+              "pc_code": "3.2",
+              "description": "Identify marketing requirements of fresh tomatoes"
+            },
+            {
+              "pc_code": "3.3",
+              "description": "Identify marketing requiremenst of processed tomatoes."
+            },
+            {
+              "pc_code": "3.4",
+              "description": "Assist in measuring tomato products (weight)."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
